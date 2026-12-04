@@ -7,18 +7,21 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 from bootstrap import REPO, ensure_env, require_tools, checkout, clean_environment, result_directory
-from cl_adapter import bridge, load_key, read_env, add_continual_learning_argument, resolve_continual_learning
+from cl_adapter import (
+    add_continual_learning_argument, bridge, load_key, read_env,
+    resolve_continual_learning, run_weights, validate_workers,
+)
 
 URL = "https://github.com/rdi-berkeley/agents-last-exam"
 REVISION = "2e91edd3cd26baa35a38127c90c8e5241dfbe62f"
 
 
-def run_task(task, key, output, upstream, environment, env, *, continual_learning):
+def run_task(task, key, output, upstream, environment, env, *, continual_learning, weights_path=None):
     task_dir = output.joinpath(*task.split("/"))
     task_dir.mkdir(parents=True)
     agent = task_dir / "agent.yaml"
     config = task_dir / "experiment.yaml"
-    with bridge(key, limit=600, continual_learning=continual_learning) as (url, token, vision):
+    with bridge(key, limit=600, continual_learning=continual_learning, weights_path=weights_path) as (url, token, vision):
         agent.write_text(json.dumps({
             "harness": "ale_claw", "executor": "local", "model": "openai/vispark/vision-large",
             "config": {
@@ -72,8 +75,10 @@ def main():
     selected = args.task or official
     if len(set(official)) != 122:
         raise RuntimeError("Expected the 122-task ALE v1.1 manifest")
-    if args.workers < 1 or len(set(selected)) != len(selected) or not set(selected) <= set(official):
-        parser.error("Use positive workers and unique published task IDs")
+    validate_workers(parser, args.workers, continual_learning and not args.prepare)
+    if not set(selected) <= set(official):
+        parser.error("Use published task IDs")
+    revisits = len(set(selected)) != len(selected)
     if args.plan:
         print(json.dumps({
             "release": "v1.1", "harness": "ale_run / ALE-Claw + Vision",
@@ -100,11 +105,16 @@ def main():
         release="v1.1", tasks=selected, workers=args.workers, continual_learning=continual_learning, revision=REVISION,
         wall_time_s=18000, environment=environment.name,
     )
-    with ThreadPoolExecutor(max_workers=args.workers) as executor:
-        outcomes = list(executor.map(
-            lambda task: run_task(task, key, output, source, environment, env, continual_learning=continual_learning),
-            selected,
-        ))
+    def run_attempt(attempt):
+        index, task = attempt
+        attempt_output = output / "attempts" / f"{index:03d}" if revisits else output
+        return run_task(
+            task, key, attempt_output, source, environment, env,
+            continual_learning=continual_learning, weights_path=weights_path,
+        )
+
+    with run_weights(continual_learning) as weights_path, ThreadPoolExecutor(max_workers=args.workers) as executor:
+        outcomes = list(executor.map(run_attempt, enumerate(selected, 1)))
     scores = [score for score in outcomes if score is not None]
     summary = {
         "planned": len(selected), "graded": len(scores),
