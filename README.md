@@ -1,6 +1,18 @@
 # Agents’ Last Exam v1.1
-
-**122 tasks · ale_run and ALE-Claw · Vision Large · optional continual learning**
+ 
+**122 tasks · ale_run and ALE-Claw · Vision CLv1 (550B) · optional continual learning**
+ 
+## What we're testing
+ 
+This repo runs Agents' Last Exam v1.1 against **Vision CLv1**, AIVOCO's 550-billion-parameter continual learning model.
+ 
+Most models are static: their weights are fixed once training ends, and anything they pick up during a task disappears when the context window closes. Vision CLv1 is built to keep learning after deployment. It updates its weights at inference time, from the live environment it is working in, so what it learns on one step carries into the next.
+ 
+Agents' Last Exam is long-horizon expert work: 122 tasks across finance, engineering, medicine, the physical and life sciences, maths and visual media, each in its own provisioned environment with up to five hours to finish. Here Vision CLv1 runs with continual learning on, so it carries what it learns from one task to the next across the whole benchmark.
+ 
+More on the model: [aivoco.com/visionclv1](https://aivoco.com/visionclv1)
+ 
+**Try the continual learning model API:** [lab.vispark.in](https://lab.vispark.in/#vision)
 
 ## Start
 
