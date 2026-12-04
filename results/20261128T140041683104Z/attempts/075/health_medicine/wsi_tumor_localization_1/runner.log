@@ -1,0 +1,4 @@
+[2026-11-28T18:29:12Z] ale_run v1.1 config=wsi_tumor_localization_1
+[2026-11-28T18:29:12Z] task 1/1 health_medicine/wsi_tumor_localization_1 executor=local
+[2026-11-28T18:29:12Z] workspace unpacked 4 entries
+[2026-11-28T18:34:40Z] run wsi_tumor_localization_1-d275d8be finished turns=5 score=0.0

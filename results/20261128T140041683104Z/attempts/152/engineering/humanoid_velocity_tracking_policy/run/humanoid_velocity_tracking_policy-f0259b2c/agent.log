@@ -1,0 +1,14 @@
+23:12:27 agent start task=engineering/humanoid_velocity_tracking_policy
+23:12:45 turn 1 run_command (28 bytes)
+23:13:16 turn 2 run_command (35 bytes)
+23:13:51 turn 3 run_command (111 bytes)
+23:14:26 turn 4 write_file (241 bytes)
+23:14:55 turn 5 run_command (34 bytes)
+23:15:34 turn 6 run_command (97 bytes)
+23:15:53 turn 7 write_file (191 bytes)
+23:16:12 turn 8 run_command (34 bytes)
+23:16:33 turn 9 run_command (233 bytes)
+23:16:53 turn 10 write_file (450 bytes)
+23:17:19 turn 11 run_command (99 bytes)
+23:17:42 turn 12 run_command (91 bytes)
+23:17:45 agent stop turns=12

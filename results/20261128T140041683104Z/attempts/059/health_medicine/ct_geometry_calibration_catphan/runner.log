@@ -1,0 +1,4 @@
+[2026-11-28T17:25:31Z] ale_run v1.1 config=ct_geometry_calibration_catphan
+[2026-11-28T17:25:31Z] task 1/1 health_medicine/ct_geometry_calibration_catphan executor=local
+[2026-11-28T17:25:31Z] workspace unpacked 4 entries
+[2026-11-28T17:30:51Z] run ct_geometry_calibration_catphan-e795ca10 finished turns=8 score=1.0

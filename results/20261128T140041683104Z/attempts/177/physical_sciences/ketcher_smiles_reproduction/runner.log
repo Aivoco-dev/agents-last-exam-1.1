@@ -1,0 +1,4 @@
+[2026-11-29T00:53:09Z] ale_run v1.1 config=ketcher_smiles_reproduction
+[2026-11-29T00:53:09Z] task 1/1 physical_sciences/ketcher_smiles_reproduction executor=local
+[2026-11-29T00:53:09Z] workspace unpacked 4 entries
+[2026-11-29T00:58:23Z] run ketcher_smiles_reproduction-4cc501cf finished turns=8 score=0.5

@@ -1,0 +1,4 @@
+[2026-11-28T19:16:22Z] ale_run v1.1 config=zdock_hiv_dimer_interface_scoring_v1
+[2026-11-28T19:16:22Z] task 1/1 life_sciences/zdock_hiv_dimer_interface_scoring_v1 executor=local
+[2026-11-28T19:16:22Z] workspace unpacked 4 entries
+[2026-11-28T19:21:02Z] run zdock_hiv_dimer_interface_scoring_v1-af669b01 finished turns=5 score=0.0

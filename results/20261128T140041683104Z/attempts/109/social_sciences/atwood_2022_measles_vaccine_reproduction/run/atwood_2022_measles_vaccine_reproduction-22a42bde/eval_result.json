@@ -1,0 +1,32 @@
+{
+  "task": "social_sciences/atwood_2022_measles_vaccine_reproduction",
+  "eval_status": "success",
+  "score": 0.0,
+  "rubric": [
+    {
+      "criterion": "The reproduction uses the stated data and specification",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The reproduced estimates match the paper",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "Robustness checks named in the task are run",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The code and tables are left behind",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    }
+  ],
+  "notes": "Some rubric criteria were not met; see the per-criterion breakdown."
+}

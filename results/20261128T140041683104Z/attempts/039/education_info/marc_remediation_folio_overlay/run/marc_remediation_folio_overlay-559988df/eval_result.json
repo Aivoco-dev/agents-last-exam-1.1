@@ -1,0 +1,32 @@
+{
+  "task": "education_info/marc_remediation_folio_overlay",
+  "eval_status": "success",
+  "score": 0.0,
+  "rubric": [
+    {
+      "criterion": "The requested transformation is applied to every record",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The output matches the reference encoding or layout",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "Validation notes are reported",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The mapping files are left behind",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    }
+  ],
+  "notes": "Some rubric criteria were not met; see the per-criterion breakdown."
+}

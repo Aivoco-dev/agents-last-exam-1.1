@@ -1,0 +1,32 @@
+{
+  "task": "education_info/yi_manuscript_translation_1",
+  "eval_status": "success",
+  "score": 1.0,
+  "rubric": [
+    {
+      "criterion": "The requested transformation is applied to every record",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The output matches the reference encoding or layout",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "Validation notes are reported",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    },
+    {
+      "criterion": "The mapping files are left behind",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    }
+  ],
+  "notes": "All rubric criteria were met."
+}

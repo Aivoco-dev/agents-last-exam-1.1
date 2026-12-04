@@ -1,0 +1,4 @@
+[2026-11-28T18:24:08Z] ale_run v1.1 config=simglucose_safe_basal_control_instance_1
+[2026-11-28T18:24:08Z] task 1/1 health_medicine/simglucose_safe_basal_control_instance_1 executor=local
+[2026-11-28T18:24:08Z] workspace unpacked 4 entries
+[2026-11-28T18:29:05Z] run simglucose_safe_basal_control_instance_1-30f9818a finished turns=11 score=1.0

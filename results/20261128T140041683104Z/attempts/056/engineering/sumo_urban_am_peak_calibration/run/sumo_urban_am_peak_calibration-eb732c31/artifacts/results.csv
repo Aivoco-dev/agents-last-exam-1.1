@@ -1,0 +1,4 @@
+metric,value
+sumo_urban_am_peak_calibrati,7.2021
+sumo_urban_am_peak_calibrati_reference,6.9621
+abs_error,0.2400

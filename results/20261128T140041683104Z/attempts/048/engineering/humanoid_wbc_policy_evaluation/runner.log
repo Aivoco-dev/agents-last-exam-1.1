@@ -1,0 +1,4 @@
+[2026-11-28T16:37:47Z] ale_run v1.1 config=humanoid_wbc_policy_evaluation
+[2026-11-28T16:37:47Z] task 1/1 engineering/humanoid_wbc_policy_evaluation executor=local
+[2026-11-28T16:37:47Z] workspace unpacked 4 entries
+[2026-11-28T16:43:06Z] run humanoid_wbc_policy_evaluation-a6d2a4ea finished turns=11 score=1.0

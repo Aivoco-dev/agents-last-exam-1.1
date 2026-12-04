@@ -1,0 +1,4 @@
+metric,value
+glm_lake_calibration,5.8880
+glm_lake_calibration_reference,5.8142
+abs_error,0.0738

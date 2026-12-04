@@ -1,0 +1,10 @@
+01:17:32 agent start task=psychology_neuro/scene2_resample
+01:17:55 turn 1 run_command (28 bytes)
+01:18:23 turn 2 run_command (32 bytes)
+01:19:09 turn 3 run_command (37 bytes)
+01:19:36 turn 4 run_command (70 bytes)
+01:20:15 turn 5 run_command (80 bytes)
+01:20:52 turn 6 run_command (97 bytes)
+01:21:15 turn 7 write_file (432 bytes)
+01:22:04 turn 8 run_command (99 bytes)
+01:22:08 agent stop turns=8

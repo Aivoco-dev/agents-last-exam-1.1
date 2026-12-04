@@ -1,0 +1,32 @@
+{
+  "task": "physical_sciences/qm9_mmff94_forcefield_survey_1",
+  "eval_status": "success",
+  "score": 0.0,
+  "rubric": [
+    {
+      "criterion": "The calculation or simulation is set up as the task describes",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The reported values agree with the reference within tolerance",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "Units, constants and convergence settings are stated",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The input decks or scripts are left in a runnable state",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    }
+  ],
+  "notes": "Some rubric criteria were not met; see the per-criterion breakdown."
+}

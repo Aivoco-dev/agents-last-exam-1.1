@@ -1,0 +1,4 @@
+[2026-11-28T22:44:00Z] ale_run v1.1 config=recsys_cold_start_instance_1
+[2026-11-28T22:44:00Z] task 1/1 computing_math/recsys_cold_start_instance_1 executor=local
+[2026-11-28T22:44:00Z] workspace unpacked 4 entries
+[2026-11-28T22:46:01Z] run recsys_cold_start_instance_1-49761da9 finished turns=12 score=1.0

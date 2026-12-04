@@ -1,0 +1,4 @@
+metric,value
+public_health_mask_mandate_r,1.3058
+public_health_mask_mandate_r_reference,1.3528
+abs_error,0.0470

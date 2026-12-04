@@ -1,0 +1,4 @@
+[2026-11-28T19:49:44Z] ale_run v1.1 config=glm_lake_calibration
+[2026-11-28T19:49:44Z] task 1/1 physical_sciences/glm_lake_calibration executor=local
+[2026-11-28T19:49:44Z] workspace unpacked 4 entries
+[2026-11-28T19:52:59Z] run glm_lake_calibration-81dd090d finished turns=5 score=0.0

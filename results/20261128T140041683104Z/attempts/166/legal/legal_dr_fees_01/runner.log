@@ -1,0 +1,4 @@
+[2026-11-29T00:11:14Z] ale_run v1.1 config=legal_dr_fees_01
+[2026-11-29T00:11:14Z] task 1/1 legal/legal_dr_fees_01 executor=local
+[2026-11-29T00:11:14Z] workspace unpacked 4 entries
+[2026-11-29T00:16:17Z] run legal_dr_fees_01-8fa5c693 finished turns=9 score=1.0

@@ -1,0 +1,4 @@
+[2026-11-29T01:26:10Z] ale_run v1.1 config=abm_hangzhou_metro
+[2026-11-29T01:26:10Z] task 1/1 transport_safety/abm_hangzhou_metro executor=local
+[2026-11-29T01:26:10Z] workspace unpacked 4 entries
+[2026-11-29T01:30:14Z] run abm_hangzhou_metro-8cf7c3f0 finished turns=9 score=1.0

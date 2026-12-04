@@ -1,0 +1,11 @@
+01:26:10 agent start task=transport_safety/abm_hangzhou_metro
+01:26:32 turn 1 run_command (28 bytes)
+01:26:53 turn 2 run_command (35 bytes)
+01:27:21 turn 3 run_command (111 bytes)
+01:27:42 turn 4 write_file (226 bytes)
+01:28:10 turn 5 run_command (34 bytes)
+01:28:39 turn 6 run_command (221 bytes)
+01:29:05 turn 7 write_file (435 bytes)
+01:29:35 turn 8 run_command (99 bytes)
+01:30:09 turn 9 run_command (91 bytes)
+01:30:12 agent stop turns=9

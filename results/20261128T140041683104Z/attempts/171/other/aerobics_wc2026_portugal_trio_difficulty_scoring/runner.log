@@ -1,0 +1,4 @@
+[2026-11-29T00:31:11Z] ale_run v1.1 config=aerobics_wc2026_portugal_trio_difficulty_scoring
+[2026-11-29T00:31:11Z] task 1/1 other/aerobics_wc2026_portugal_trio_difficulty_scoring executor=local
+[2026-11-29T00:31:11Z] workspace unpacked 4 entries
+[2026-11-29T00:34:06Z] run aerobics_wc2026_portugal_trio_difficulty_scoring-d818ce96 finished turns=8 score=1.0

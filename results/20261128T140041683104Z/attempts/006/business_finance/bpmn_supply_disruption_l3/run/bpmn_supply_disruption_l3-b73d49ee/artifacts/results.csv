@@ -1,0 +1,4 @@
+metric,value
+bpmn_supply_disruption_l3,5.8965
+bpmn_supply_disruption_l3_reference,6.0916
+abs_error,0.1951

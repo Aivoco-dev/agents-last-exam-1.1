@@ -1,0 +1,4 @@
+metric,value
+idp_ensemble_scoring,5.9676
+idp_ensemble_scoring_reference,5.7585
+abs_error,0.2091

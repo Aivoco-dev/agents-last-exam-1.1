@@ -1,0 +1,4 @@
+[2026-11-28T17:39:00Z] ale_run v1.1 config=flusight_offline_hosp_forecast_2024_12_14
+[2026-11-28T17:39:00Z] task 1/1 health_medicine/flusight_offline_hosp_forecast_2024_12_14 executor=local
+[2026-11-28T17:39:00Z] workspace unpacked 4 entries
+[2026-11-28T17:41:01Z] run flusight_offline_hosp_forecast_2024_12_14-3699a130 finished turns=7 score=0.0

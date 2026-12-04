@@ -1,0 +1,4 @@
+[2026-11-29T01:09:02Z] ale_run v1.1 config=silicon_bse_absorption
+[2026-11-29T01:09:02Z] task 1/1 physical_sciences/silicon_bse_absorption executor=local
+[2026-11-29T01:09:02Z] workspace unpacked 4 entries
+[2026-11-29T01:11:49Z] run silicon_bse_absorption-1dafa30a finished turns=9 score=0.5

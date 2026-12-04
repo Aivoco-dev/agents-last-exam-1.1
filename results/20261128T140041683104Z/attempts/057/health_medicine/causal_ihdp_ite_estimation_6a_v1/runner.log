@@ -1,0 +1,4 @@
+[2026-11-28T17:17:36Z] ale_run v1.1 config=causal_ihdp_ite_estimation_6a_v1
+[2026-11-28T17:17:36Z] task 1/1 health_medicine/causal_ihdp_ite_estimation_6a_v1 executor=local
+[2026-11-28T17:17:36Z] workspace unpacked 4 entries
+[2026-11-28T17:22:28Z] run causal_ihdp_ite_estimation_6a_v1-4f98376f finished turns=5 score=0.0

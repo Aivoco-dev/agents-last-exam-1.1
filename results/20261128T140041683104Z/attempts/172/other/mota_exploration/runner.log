@@ -1,0 +1,4 @@
+[2026-11-29T00:34:21Z] ale_run v1.1 config=mota_exploration
+[2026-11-29T00:34:21Z] task 1/1 other/mota_exploration executor=local
+[2026-11-29T00:34:21Z] workspace unpacked 4 entries
+[2026-11-29T00:36:48Z] run mota_exploration-6dfb1913 finished turns=12 score=1.0

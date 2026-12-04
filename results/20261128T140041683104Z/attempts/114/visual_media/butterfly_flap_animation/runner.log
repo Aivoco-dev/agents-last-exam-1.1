@@ -1,0 +1,4 @@
+[2026-11-28T20:54:31Z] ale_run v1.1 config=butterfly_flap_animation
+[2026-11-28T20:54:31Z] task 1/1 visual_media/butterfly_flap_animation executor=local
+[2026-11-28T20:54:31Z] workspace unpacked 4 entries
+[2026-11-28T20:57:34Z] run butterfly_flap_animation-63c59550 finished turns=5 score=0.0

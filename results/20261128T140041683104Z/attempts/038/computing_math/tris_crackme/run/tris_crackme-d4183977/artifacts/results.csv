@@ -1,0 +1,4 @@
+metric,value
+tris_crackme,4.9645
+tris_crackme_reference,5.2095
+abs_error,0.2450

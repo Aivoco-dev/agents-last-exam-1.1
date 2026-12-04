@@ -1,0 +1,4 @@
+[2026-11-28T22:16:26Z] ale_run v1.1 config=cp_test_gen_1
+[2026-11-28T22:16:26Z] task 1/1 computing_math/cp_test_gen_1 executor=local
+[2026-11-28T22:16:26Z] workspace unpacked 4 entries
+[2026-11-28T22:21:49Z] run cp_test_gen_1-f38b0fb1 finished turns=10 score=1.0

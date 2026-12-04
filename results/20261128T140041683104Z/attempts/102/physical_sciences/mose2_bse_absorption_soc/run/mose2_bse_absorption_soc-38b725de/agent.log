@@ -1,0 +1,13 @@
+20:05:52 agent start task=physical_sciences/mose2_bse_absorption_soc
+20:06:10 turn 1 run_command (28 bytes)
+20:06:33 turn 2 run_command (35 bytes)
+20:06:51 turn 3 run_command (111 bytes)
+20:07:11 turn 4 write_file (232 bytes)
+20:07:24 turn 5 run_command (34 bytes)
+20:07:39 turn 6 run_command (97 bytes)
+20:07:58 turn 7 write_file (182 bytes)
+20:08:16 turn 8 run_command (34 bytes)
+20:08:27 turn 9 run_command (233 bytes)
+20:08:49 turn 10 write_file (441 bytes)
+20:09:13 turn 11 run_command (99 bytes)
+20:09:15 agent stop turns=11

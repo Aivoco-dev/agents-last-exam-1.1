@@ -1,0 +1,4 @@
+[2026-11-28T17:22:39Z] ale_run v1.1 config=crf_sdtm_mapping_1
+[2026-11-28T17:22:39Z] task 1/1 health_medicine/crf_sdtm_mapping_1 executor=local
+[2026-11-28T17:22:39Z] workspace unpacked 4 entries
+[2026-11-28T17:25:19Z] run crf_sdtm_mapping_1-a260b13e finished turns=7 score=1.0

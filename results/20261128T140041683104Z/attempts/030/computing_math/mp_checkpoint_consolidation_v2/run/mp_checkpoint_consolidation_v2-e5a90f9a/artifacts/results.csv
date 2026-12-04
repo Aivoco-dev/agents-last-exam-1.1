@@ -1,0 +1,4 @@
+metric,value
+mp_checkpoint_consolidation_,7.1785
+mp_checkpoint_consolidation__reference,7.1289
+abs_error,0.0496

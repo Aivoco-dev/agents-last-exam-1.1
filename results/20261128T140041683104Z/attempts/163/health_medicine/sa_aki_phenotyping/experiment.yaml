@@ -1,0 +1,16 @@
+{
+  "name": "vision-cl-sa_aki_phenotyping",
+  "agents": [
+    "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/163/health_medicine/sa_aki_phenotyping/agent.yaml"
+  ],
+  "environment": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/ale-local.yaml",
+  "tasks": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/163/health_medicine/sa_aki_phenotyping/tasks.txt",
+  "output": {
+    "root": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/163/health_medicine/sa_aki_phenotyping/run"
+  },
+  "concurrency": 1,
+  "wall_time_s": 18000,
+  "auto_resume": false,
+  "max_attempts": 1,
+  "cleanup_mode": "delete"
+}

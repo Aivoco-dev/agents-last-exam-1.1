@@ -1,0 +1,4 @@
+[2026-11-28T18:08:03Z] ale_run v1.1 config=obermeyer_bias_reproduction
+[2026-11-28T18:08:03Z] task 1/1 health_medicine/obermeyer_bias_reproduction executor=local
+[2026-11-28T18:08:03Z] workspace unpacked 4 entries
+[2026-11-28T18:11:15Z] run obermeyer_bias_reproduction-d98a9a42 finished turns=8 score=1.0

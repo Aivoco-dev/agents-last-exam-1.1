@@ -1,0 +1,4 @@
+[2026-11-28T17:04:17Z] ale_run v1.1 config=power_10kv_feeder_reliability_001
+[2026-11-28T17:04:17Z] task 1/1 engineering/power_10kv_feeder_reliability_001 executor=local
+[2026-11-28T17:04:17Z] workspace unpacked 4 entries
+[2026-11-28T17:06:32Z] run power_10kv_feeder_reliability_001-672dda33 finished turns=11 score=1.0

@@ -1,0 +1,4 @@
+[2026-11-28T16:32:14Z] ale_run v1.1 config=gcode
+[2026-11-28T16:32:14Z] task 1/1 engineering/gcode executor=local
+[2026-11-28T16:32:14Z] workspace unpacked 4 entries
+[2026-11-28T16:34:26Z] run gcode-f94dd78d finished turns=9 score=1.0

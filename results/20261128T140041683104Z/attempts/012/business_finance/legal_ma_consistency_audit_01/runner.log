@@ -1,0 +1,4 @@
+[2026-11-28T14:39:14Z] ale_run v1.1 config=legal_ma_consistency_audit_01
+[2026-11-28T14:39:14Z] task 1/1 business_finance/legal_ma_consistency_audit_01 executor=local
+[2026-11-28T14:39:14Z] workspace unpacked 4 entries
+[2026-11-28T14:42:50Z] run legal_ma_consistency_audit_01-dd8ef30e finished turns=5 score=0.0

@@ -1,0 +1,4 @@
+[2026-11-28T14:29:51Z] ale_run v1.1 config=equity_research_summary
+[2026-11-28T14:29:51Z] task 1/1 business_finance/equity_research_summary executor=local
+[2026-11-28T14:29:51Z] workspace unpacked 4 entries
+[2026-11-28T14:33:41Z] run equity_research_summary-9fcd644b finished turns=7 score=1.0

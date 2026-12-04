@@ -1,0 +1,4 @@
+[2026-11-28T21:09:13Z] ale_run v1.1 config=project_migration
+[2026-11-28T21:09:13Z] task 1/1 visual_media/project_migration executor=local
+[2026-11-28T21:09:13Z] workspace unpacked 4 entries
+[2026-11-28T21:11:48Z] run project_migration-49beec82 finished turns=9 score=1.0

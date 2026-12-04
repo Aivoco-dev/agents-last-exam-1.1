@@ -1,0 +1,4 @@
+metric,value
+nsclc_radiomics_cox_signatur,6.4282
+nsclc_radiomics_cox_signatur_reference,6.7584
+abs_error,0.3302

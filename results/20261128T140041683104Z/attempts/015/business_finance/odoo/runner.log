@@ -1,0 +1,4 @@
+[2026-11-28T14:48:02Z] ale_run v1.1 config=odoo
+[2026-11-28T14:48:02Z] task 1/1 business_finance/odoo executor=local
+[2026-11-28T14:48:02Z] workspace unpacked 4 entries
+[2026-11-28T14:49:44Z] run odoo-6274af88 finished turns=5 score=0.5

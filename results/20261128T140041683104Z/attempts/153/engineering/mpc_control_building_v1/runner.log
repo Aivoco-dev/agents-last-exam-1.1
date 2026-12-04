@@ -1,0 +1,4 @@
+[2026-11-28T23:17:55Z] ale_run v1.1 config=mpc_control_building_v1
+[2026-11-28T23:17:55Z] task 1/1 engineering/mpc_control_building_v1 executor=local
+[2026-11-28T23:17:55Z] workspace unpacked 4 entries
+[2026-11-28T23:22:25Z] run mpc_control_building_v1-e96c9d89 finished turns=8 score=0.0

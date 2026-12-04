@@ -1,0 +1,4 @@
+[2026-11-28T21:25:19Z] ale_run v1.1 config=ar_full_1500
+[2026-11-28T21:25:19Z] task 1/1 business_finance/ar_full_1500 executor=local
+[2026-11-28T21:25:19Z] workspace unpacked 4 entries
+[2026-11-28T21:27:56Z] run ar_full_1500-80bb3aea finished turns=7 score=0.0

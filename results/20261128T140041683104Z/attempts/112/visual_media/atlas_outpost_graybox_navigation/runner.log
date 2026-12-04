@@ -1,0 +1,4 @@
+[2026-11-28T20:44:14Z] ale_run v1.1 config=atlas_outpost_graybox_navigation
+[2026-11-28T20:44:14Z] task 1/1 visual_media/atlas_outpost_graybox_navigation executor=local
+[2026-11-28T20:44:14Z] workspace unpacked 4 entries
+[2026-11-28T20:49:06Z] run atlas_outpost_graybox_navigation-63f18302 finished turns=8 score=1.0

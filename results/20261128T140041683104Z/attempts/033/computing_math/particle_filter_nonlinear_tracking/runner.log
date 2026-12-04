@@ -1,0 +1,4 @@
+[2026-11-28T15:48:01Z] ale_run v1.1 config=particle_filter_nonlinear_tracking
+[2026-11-28T15:48:01Z] task 1/1 computing_math/particle_filter_nonlinear_tracking executor=local
+[2026-11-28T15:48:01Z] workspace unpacked 4 entries
+[2026-11-28T15:51:34Z] run particle_filter_nonlinear_tracking-475f7e35 finished turns=11 score=1.0

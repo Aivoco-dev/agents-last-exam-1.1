@@ -1,0 +1,4 @@
+[2026-11-28T18:11:25Z] ale_run v1.1 config=prostate_imrt_matrad_reproduction
+[2026-11-28T18:11:25Z] task 1/1 health_medicine/prostate_imrt_matrad_reproduction executor=local
+[2026-11-28T18:11:25Z] workspace unpacked 4 entries
+[2026-11-28T18:15:30Z] run prostate_imrt_matrad_reproduction-72258e05 finished turns=11 score=1.0

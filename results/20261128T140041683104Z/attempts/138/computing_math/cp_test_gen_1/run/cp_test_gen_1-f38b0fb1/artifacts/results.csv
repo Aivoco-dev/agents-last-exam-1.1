@@ -1,0 +1,4 @@
+metric,value
+cp_test_gen_1,4.4457
+cp_test_gen_1_reference,4.7006
+abs_error,0.2549

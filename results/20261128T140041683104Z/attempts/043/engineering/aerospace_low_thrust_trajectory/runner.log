@@ -1,0 +1,4 @@
+[2026-11-28T16:22:21Z] ale_run v1.1 config=aerospace_low_thrust_trajectory
+[2026-11-28T16:22:21Z] task 1/1 engineering/aerospace_low_thrust_trajectory executor=local
+[2026-11-28T16:22:21Z] workspace unpacked 4 entries
+[2026-11-28T16:24:21Z] run aerospace_low_thrust_trajectory-c10731d4 finished turns=5 score=0.0

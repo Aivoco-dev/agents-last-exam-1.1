@@ -1,0 +1,4 @@
+[2026-11-28T20:49:22Z] ale_run v1.1 config=blender_character_reconstruction_from_multiview_01
+[2026-11-28T20:49:22Z] task 1/1 visual_media/blender_character_reconstruction_from_multiview_01 executor=local
+[2026-11-28T20:49:22Z] workspace unpacked 4 entries
+[2026-11-28T20:54:18Z] run blender_character_reconstruction_from_multiview_01-bf2c7735 finished turns=5 score=0.0

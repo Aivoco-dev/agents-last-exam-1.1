@@ -1,0 +1,4 @@
+[2026-11-28T20:57:41Z] ale_run v1.1 config=chroma_key_from_reference
+[2026-11-28T20:57:41Z] task 1/1 visual_media/chroma_key_from_reference executor=local
+[2026-11-28T20:57:41Z] workspace unpacked 4 entries
+[2026-11-28T21:00:05Z] run chroma_key_from_reference-a4f9e9df finished turns=5 score=0.0

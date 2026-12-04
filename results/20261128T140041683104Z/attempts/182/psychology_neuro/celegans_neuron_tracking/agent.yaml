@@ -1,0 +1,16 @@
+{
+  "harness": "ale_claw",
+  "executor": "local",
+  "model": "openai/vispark/vision-large",
+  "config": {
+    "base_url": "http://127.0.0.1:47844/v1",
+    "api_key": "${env:VISION_ADAPTER_TOKEN}",
+    "max_turns": 500,
+    "disable_delegate_gui": true,
+    "disabled_tools": [
+      "delegate_general",
+      "web_search",
+      "web_fetch"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+metric,value
+microdicom_nih_cxr_reader_ad,1.3221
+microdicom_nih_cxr_reader_ad_reference,1.4002
+abs_error,0.0781

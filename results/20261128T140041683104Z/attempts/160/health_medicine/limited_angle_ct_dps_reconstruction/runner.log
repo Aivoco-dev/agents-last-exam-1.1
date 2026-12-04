@@ -1,0 +1,4 @@
+[2026-11-28T23:44:54Z] ale_run v1.1 config=limited_angle_ct_dps_reconstruction
+[2026-11-28T23:44:54Z] task 1/1 health_medicine/limited_angle_ct_dps_reconstruction executor=local
+[2026-11-28T23:44:54Z] workspace unpacked 4 entries
+[2026-11-28T23:49:27Z] run limited_angle_ct_dps_reconstruction-d3b9926b finished turns=8 score=0.0

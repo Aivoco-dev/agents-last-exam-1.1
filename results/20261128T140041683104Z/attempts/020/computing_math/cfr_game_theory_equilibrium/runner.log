@@ -1,0 +1,4 @@
+[2026-11-28T15:01:02Z] ale_run v1.1 config=cfr_game_theory_equilibrium
+[2026-11-28T15:01:02Z] task 1/1 computing_math/cfr_game_theory_equilibrium executor=local
+[2026-11-28T15:01:02Z] workspace unpacked 4 entries
+[2026-11-28T15:04:29Z] run cfr_game_theory_equilibrium-d17f2035 finished turns=7 score=0.0

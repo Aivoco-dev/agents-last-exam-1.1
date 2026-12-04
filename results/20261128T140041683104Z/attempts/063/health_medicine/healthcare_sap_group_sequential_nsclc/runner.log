@@ -1,0 +1,4 @@
+[2026-11-28T17:41:12Z] ale_run v1.1 config=healthcare_sap_group_sequential_nsclc
+[2026-11-28T17:41:12Z] task 1/1 health_medicine/healthcare_sap_group_sequential_nsclc executor=local
+[2026-11-28T17:41:12Z] workspace unpacked 4 entries
+[2026-11-28T17:44:52Z] run healthcare_sap_group_sequential_nsclc-dd539050 finished turns=5 score=0.0

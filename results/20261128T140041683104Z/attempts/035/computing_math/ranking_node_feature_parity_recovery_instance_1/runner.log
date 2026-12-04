@@ -1,0 +1,4 @@
+[2026-11-28T15:55:44Z] ale_run v1.1 config=ranking_node_feature_parity_recovery_instance_1
+[2026-11-28T15:55:44Z] task 1/1 computing_math/ranking_node_feature_parity_recovery_instance_1 executor=local
+[2026-11-28T15:55:44Z] workspace unpacked 4 entries
+[2026-11-28T16:00:55Z] run ranking_node_feature_parity_recovery_instance_1-c1b73f8b finished turns=9 score=1.0

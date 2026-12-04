@@ -1,0 +1,4 @@
+metric,value
+amber_three_stage_mmgbsa_wor,7.2009
+amber_three_stage_mmgbsa_wor_reference,6.9993
+abs_error,0.2016

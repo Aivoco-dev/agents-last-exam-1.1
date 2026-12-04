@@ -1,0 +1,4 @@
+[2026-11-28T19:43:22Z] ale_run v1.1 config=exact_diag_heisenberg_j1j2
+[2026-11-28T19:43:22Z] task 1/1 physical_sciences/exact_diag_heisenberg_j1j2 executor=local
+[2026-11-28T19:43:22Z] workspace unpacked 4 entries
+[2026-11-28T19:45:51Z] run exact_diag_heisenberg_j1j2-857ce12a finished turns=11 score=1.0

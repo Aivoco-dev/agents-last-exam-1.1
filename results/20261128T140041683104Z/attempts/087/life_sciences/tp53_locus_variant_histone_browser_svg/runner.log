@@ -1,0 +1,4 @@
+[2026-11-28T19:11:26Z] ale_run v1.1 config=tp53_locus_variant_histone_browser_svg
+[2026-11-28T19:11:26Z] task 1/1 life_sciences/tp53_locus_variant_histone_browser_svg executor=local
+[2026-11-28T19:11:26Z] workspace unpacked 4 entries
+[2026-11-28T19:14:06Z] run tp53_locus_variant_histone_browser_svg-9187fd99 finished turns=8 score=1.0

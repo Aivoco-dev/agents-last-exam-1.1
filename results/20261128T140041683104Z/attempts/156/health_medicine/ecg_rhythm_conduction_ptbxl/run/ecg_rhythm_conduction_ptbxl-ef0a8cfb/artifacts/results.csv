@@ -1,0 +1,4 @@
+metric,value
+ecg_rhythm_conduction_ptbxl,9.3816
+ecg_rhythm_conduction_ptbxl_reference,9.2681
+abs_error,0.1135

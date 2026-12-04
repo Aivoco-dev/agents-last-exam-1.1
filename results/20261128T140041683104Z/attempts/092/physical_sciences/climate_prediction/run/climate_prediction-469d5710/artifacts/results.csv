@@ -1,0 +1,4 @@
+metric,value
+climate_prediction,7.6170
+climate_prediction_reference,7.2702
+abs_error,0.3468

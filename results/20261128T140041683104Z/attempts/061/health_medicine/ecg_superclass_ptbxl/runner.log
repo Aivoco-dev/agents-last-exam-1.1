@@ -1,0 +1,4 @@
+[2026-11-28T17:36:43Z] ale_run v1.1 config=ecg_superclass_ptbxl
+[2026-11-28T17:36:43Z] task 1/1 health_medicine/ecg_superclass_ptbxl executor=local
+[2026-11-28T17:36:43Z] workspace unpacked 4 entries
+[2026-11-28T17:38:50Z] run ecg_superclass_ptbxl-06471a0d finished turns=11 score=1.0

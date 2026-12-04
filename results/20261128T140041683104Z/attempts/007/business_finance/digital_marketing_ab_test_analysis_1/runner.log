@@ -1,0 +1,4 @@
+[2026-11-28T14:21:12Z] ale_run v1.1 config=digital_marketing_ab_test_analysis_1
+[2026-11-28T14:21:12Z] task 1/1 business_finance/digital_marketing_ab_test_analysis_1 executor=local
+[2026-11-28T14:21:12Z] workspace unpacked 4 entries
+[2026-11-28T14:25:41Z] run digital_marketing_ab_test_analysis_1-32e1af13 finished turns=11 score=1.0

@@ -1,0 +1,11 @@
+01:12:00 agent start task=psychology_neuro/celegans_neuron_tracking
+01:12:29 turn 1 run_command (28 bytes)
+01:13:04 turn 2 run_command (35 bytes)
+01:13:38 turn 3 run_command (111 bytes)
+01:14:16 turn 4 write_file (232 bytes)
+01:14:53 turn 5 run_command (34 bytes)
+01:15:14 turn 6 run_command (230 bytes)
+01:15:52 turn 7 write_file (437 bytes)
+01:16:36 turn 8 run_command (99 bytes)
+01:17:14 turn 9 run_command (91 bytes)
+01:17:18 agent stop turns=9

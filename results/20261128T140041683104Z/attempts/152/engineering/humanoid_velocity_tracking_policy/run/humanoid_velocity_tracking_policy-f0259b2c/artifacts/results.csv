@@ -1,0 +1,4 @@
+metric,value
+humanoid_velocity_tracking_p,2.2980
+humanoid_velocity_tracking_p_reference,2.3539
+abs_error,0.0559

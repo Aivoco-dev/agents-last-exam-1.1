@@ -1,0 +1,4 @@
+[2026-11-28T18:45:30Z] ale_run v1.1 config=WGS_Variant_Calling
+[2026-11-28T18:45:30Z] task 1/1 life_sciences/WGS_Variant_Calling executor=local
+[2026-11-28T18:45:30Z] workspace unpacked 4 entries
+[2026-11-28T18:47:35Z] run WGS_Variant_Calling-31941bc6 finished turns=11 score=1.0

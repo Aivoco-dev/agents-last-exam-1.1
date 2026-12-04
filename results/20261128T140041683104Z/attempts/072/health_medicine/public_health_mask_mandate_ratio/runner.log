@@ -1,0 +1,4 @@
+[2026-11-28T18:15:47Z] ale_run v1.1 config=public_health_mask_mandate_ratio
+[2026-11-28T18:15:47Z] task 1/1 health_medicine/public_health_mask_mandate_ratio executor=local
+[2026-11-28T18:15:47Z] workspace unpacked 4 entries
+[2026-11-28T18:20:08Z] run public_health_mask_mandate_ratio-922b71b0 finished turns=5 score=0.0

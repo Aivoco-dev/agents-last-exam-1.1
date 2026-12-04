@@ -1,0 +1,4 @@
+[2026-11-28T22:46:13Z] ale_run v1.1 config=tris_crackme
+[2026-11-28T22:46:13Z] task 1/1 computing_math/tris_crackme executor=local
+[2026-11-28T22:46:13Z] workspace unpacked 4 entries
+[2026-11-28T22:51:11Z] run tris_crackme-ab81f2a1 finished turns=9 score=0.0

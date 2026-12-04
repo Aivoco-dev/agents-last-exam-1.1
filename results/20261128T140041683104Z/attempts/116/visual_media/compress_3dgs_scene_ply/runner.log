@@ -1,0 +1,4 @@
+[2026-11-28T21:00:14Z] ale_run v1.1 config=compress_3dgs_scene_ply
+[2026-11-28T21:00:14Z] task 1/1 visual_media/compress_3dgs_scene_ply executor=local
+[2026-11-28T21:00:14Z] workspace unpacked 4 entries
+[2026-11-28T21:02:14Z] run compress_3dgs_scene_ply-ddf42254 finished turns=8 score=1.0
