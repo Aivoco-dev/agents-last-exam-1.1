@@ -1,0 +1,5 @@
+[2026-11-28T14:53:24Z] ale_run v1.1 config=sec_10k_financial_parsing
+[2026-11-28T14:53:24Z] task 1/1 business_finance/sec_10k_financial_parsing executor=local
+[2026-11-28T14:53:24Z] workspace unpacked 4 entries
+[2026-11-28T14:53:24Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T14:55:18Z] run sec_10k_financial_parsing-5a27d297 finished turns=5 score=0.0

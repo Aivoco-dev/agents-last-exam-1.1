@@ -1,0 +1,5 @@
+[2026-11-28T18:02:30Z] ale_run v1.1 config=nsclc_radiomics_cox_signature_v1
+[2026-11-28T18:02:30Z] task 1/1 health_medicine/nsclc_radiomics_cox_signature_v1 executor=local
+[2026-11-28T18:02:30Z] workspace unpacked 4 entries
+[2026-11-28T18:02:30Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T18:07:55Z] run nsclc_radiomics_cox_signature_v1-201bbae2 finished turns=9 score=1.0

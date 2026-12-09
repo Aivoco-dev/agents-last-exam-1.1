@@ -1,0 +1,5 @@
+[2026-11-28T14:57:19Z] ale_run v1.1 config=taxform_4_1
+[2026-11-28T14:57:19Z] task 1/1 business_finance/taxform_4_1 executor=local
+[2026-11-28T14:57:19Z] workspace unpacked 4 entries
+[2026-11-28T14:57:19Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T15:00:49Z] run taxform_4_1-7d5990de finished turns=8 score=1.0

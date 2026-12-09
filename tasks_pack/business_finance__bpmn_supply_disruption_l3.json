@@ -1,0 +1,59 @@
+{
+  "id": "business_finance/bpmn_supply_disruption_l3",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Model the supply disruption path in process.bpmn: identify the level three tasks on the critical path, compute the added lead time and name the mitigation that shortens it most. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/bpmn_supply_disruption_l3/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8e06c9892611d7fef1fd09e6bcb2ab8f2e45a558bd43c9af3e56306daba19674"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/bpmn_supply_disruption_l3/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Model the supply disruption path in process.bpmn: identify the level three tasks on the critical path, compute the added lead time and name the mitigation that shortens it most.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "business_finance/bpmn_supply_disruption_l3",
+      "clauses": [
+        "Model the supply disruption path in process.bpmn: identify the level three tasks on the critical path, compute the added lead time and name the mitigation that shortens it most.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Model the supply disruption path in process.bpmn: identify the level three tasks on the critical path, compute the added lead time and name the mitigation that shortens it most. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

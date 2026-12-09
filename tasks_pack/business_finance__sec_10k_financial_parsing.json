@@ -1,0 +1,60 @@
+{
+  "id": "business_finance/sec_10k_financial_parsing",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Parse the 10-K text in filing.txt and pull the three year income statement, the segment revenue and the risk factors count. Save the extracted tables to results.csv and the summary to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/sec_10k_financial_parsing/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d7d3ac06176bb703c18f324f42f3dfbb416d3403d7861575a11c05158874b33f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/sec_10k_financial_parsing/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Parse the 10-K text in filing.txt and pull the three year income statement, the segment revenue and the risk factors count.",
+      "Save the extracted tables to results.csv and the summary to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/sec_10k_financial_parsing",
+      "clauses": [
+        "Parse the 10-K text in filing.txt and pull the three year income statement, the segment revenue and the risk factors count.",
+        "Save the extracted tables to results.csv and the summary to report.md."
+      ],
+      "artifacts": [
+        "filing.txt",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Parse the 10-K text in filing.txt and pull the three year income statement, the segment revenue and the risk factors count. Save the extracted tables to results.csv and the summary to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

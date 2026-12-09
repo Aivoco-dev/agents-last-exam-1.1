@@ -1,0 +1,32 @@
+{
+  "task": "life_sciences/tcga_brca_deg_analysis",
+  "eval_status": "success",
+  "score": 0.0,
+  "rubric": [
+    {
+      "criterion": "The pipeline processes the provided samples end to end",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The reported measurements agree with the reference",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "Parameters and thresholds are documented",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The outputs left behind include the intermediate data",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    }
+  ],
+  "notes": "Some rubric criteria were not met; see the per-criterion breakdown."
+}

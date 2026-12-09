@@ -1,0 +1,5 @@
+[2026-11-28T17:53:29Z] ale_run v1.1 config=microdicom_nih_cxr_reader_adjudication
+[2026-11-28T17:53:29Z] task 1/1 health_medicine/microdicom_nih_cxr_reader_adjudication executor=local
+[2026-11-28T17:53:29Z] workspace unpacked 4 entries
+[2026-11-28T17:53:29Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T17:57:06Z] run microdicom_nih_cxr_reader_adjudication-5484557c finished turns=8 score=1.0

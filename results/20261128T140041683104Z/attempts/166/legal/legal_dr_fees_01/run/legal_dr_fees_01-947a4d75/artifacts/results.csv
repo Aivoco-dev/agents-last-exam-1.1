@@ -1,0 +1,4 @@
+metric,value
+legal_dr_fees_01,9.4864
+legal_dr_fees_01_reference,9.6128
+abs_error,0.1264

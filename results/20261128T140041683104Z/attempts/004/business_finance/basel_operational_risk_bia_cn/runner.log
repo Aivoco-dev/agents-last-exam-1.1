@@ -1,0 +1,5 @@
+[2026-11-28T14:10:46Z] ale_run v1.1 config=basel_operational_risk_bia_cn
+[2026-11-28T14:10:46Z] task 1/1 business_finance/basel_operational_risk_bia_cn executor=local
+[2026-11-28T14:10:46Z] workspace unpacked 4 entries
+[2026-11-28T14:10:46Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T14:14:05Z] run basel_operational_risk_bia_cn-abbf4e1f finished turns=7 score=0.0

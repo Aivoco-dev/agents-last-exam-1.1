@@ -1,0 +1,5 @@
+[2026-11-28T23:12:27Z] ale_run v1.1 config=humanoid_velocity_tracking_policy
+[2026-11-28T23:12:27Z] task 1/1 engineering/humanoid_velocity_tracking_policy executor=local
+[2026-11-28T23:12:27Z] workspace unpacked 4 entries
+[2026-11-28T23:12:27Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T23:17:48Z] run humanoid_velocity_tracking_policy-ca1539e2 finished turns=10 score=1.0

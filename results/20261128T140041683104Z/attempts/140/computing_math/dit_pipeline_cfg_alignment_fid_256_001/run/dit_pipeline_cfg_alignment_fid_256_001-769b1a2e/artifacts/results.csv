@@ -1,0 +1,4 @@
+metric,value
+dit_pipeline_cfg_alignment_f,8.9395
+dit_pipeline_cfg_alignment_f_reference,9.3525
+abs_error,0.4130

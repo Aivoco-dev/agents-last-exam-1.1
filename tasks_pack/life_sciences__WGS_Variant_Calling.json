@@ -1,0 +1,60 @@
+{
+  "id": "life_sciences/WGS_Variant_Calling",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Call variants for the sample in fastq/ against the reference, filter to the quality thresholds in spec.md and report how many pass. Save the VCF, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/WGS_Variant_Calling/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:70572281d7f72b5359c4c8b1cb11cd255418b9d564cd5111b11e89e3ba7c2ef9"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/WGS_Variant_Calling/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Call variants for the sample in fastq/ against the reference, filter to the quality thresholds in spec.md and report how many pass.",
+      "Save the VCF, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/WGS_Variant_Calling",
+      "clauses": [
+        "Call variants for the sample in fastq/ against the reference, filter to the quality thresholds in spec.md and report how many pass.",
+        "Save the VCF, results.csv and report.md."
+      ],
+      "artifacts": [
+        "spec.md",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Call variants for the sample in fastq/ against the reference, filter to the quality thresholds in spec.md and report how many pass. Save the VCF, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

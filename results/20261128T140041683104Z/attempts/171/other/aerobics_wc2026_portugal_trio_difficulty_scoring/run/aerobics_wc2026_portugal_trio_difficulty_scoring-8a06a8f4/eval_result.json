@@ -1,0 +1,32 @@
+{
+  "task": "other/aerobics_wc2026_portugal_trio_difficulty_scoring",
+  "eval_status": "success",
+  "score": 1.0,
+  "rubric": [
+    {
+      "criterion": "The requested deliverable exists",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "Its content matches the reference outcome",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The approach is described",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    },
+    {
+      "criterion": "The supporting files are left behind",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    }
+  ],
+  "notes": "All rubric criteria were met."
+}

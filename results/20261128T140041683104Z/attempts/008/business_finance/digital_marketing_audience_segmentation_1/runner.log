@@ -1,0 +1,5 @@
+[2026-11-28T14:25:57Z] ale_run v1.1 config=digital_marketing_audience_segmentation_1
+[2026-11-28T14:25:57Z] task 1/1 business_finance/digital_marketing_audience_segmentation_1 executor=local
+[2026-11-28T14:25:57Z] workspace unpacked 4 entries
+[2026-11-28T14:25:57Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T14:29:40Z] run digital_marketing_audience_segmentation_1-602e23a2 finished turns=6 score=0.0

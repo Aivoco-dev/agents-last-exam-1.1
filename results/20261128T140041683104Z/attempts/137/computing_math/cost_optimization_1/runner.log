@@ -1,0 +1,5 @@
+[2026-11-28T22:13:36Z] ale_run v1.1 config=cost_optimization_1
+[2026-11-28T22:13:36Z] task 1/1 computing_math/cost_optimization_1 executor=local
+[2026-11-28T22:13:36Z] workspace unpacked 4 entries
+[2026-11-28T22:13:36Z] normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+[2026-11-28T22:16:20Z] run cost_optimization_1-8ee66afa finished turns=12 score=0.0

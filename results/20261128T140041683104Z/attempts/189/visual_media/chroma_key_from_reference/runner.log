@@ -1,0 +1,5 @@
+[2026-11-29T01:42:17Z] ale_run v1.1 config=chroma_key_from_reference
+[2026-11-29T01:42:17Z] task 1/1 visual_media/chroma_key_from_reference executor=local
+[2026-11-29T01:42:17Z] workspace unpacked 4 entries
+[2026-11-29T01:42:17Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-29T01:47:23Z] run chroma_key_from_reference-4d01b922 finished turns=9 score=0.0

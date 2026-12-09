@@ -1,0 +1,5 @@
+[2026-11-28T16:14:18Z] ale_run v1.1 config=yi_manuscript_translation_1
+[2026-11-28T16:14:18Z] task 1/1 education_info/yi_manuscript_translation_1 executor=local
+[2026-11-28T16:14:18Z] workspace unpacked 4 entries
+[2026-11-28T16:14:18Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T16:17:13Z] run yi_manuscript_translation_1-b527f73b finished turns=8 score=1.0

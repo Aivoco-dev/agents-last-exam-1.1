@@ -1,0 +1,5 @@
+[2026-11-29T00:42:07Z] ale_run v1.1 config=egt710_table1_smiles_extraction
+[2026-11-29T00:42:07Z] task 1/1 physical_sciences/egt710_table1_smiles_extraction executor=local
+[2026-11-29T00:42:07Z] workspace unpacked 4 entries
+[2026-11-29T00:42:07Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-29T00:46:10Z] run egt710_table1_smiles_extraction-bd7481bd finished turns=9 score=1.0

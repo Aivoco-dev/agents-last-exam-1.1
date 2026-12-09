@@ -1,0 +1,4 @@
+metric,value
+flusight_offline_hosp_foreca,3.9765
+flusight_offline_hosp_foreca_reference,3.7453
+abs_error,0.2312

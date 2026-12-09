@@ -1,0 +1,5 @@
+[2026-11-28T14:36:21Z] ale_run v1.1 config=internal_employee_agent_instance_1
+[2026-11-28T14:36:21Z] task 1/1 business_finance/internal_employee_agent_instance_1 executor=local
+[2026-11-28T14:36:21Z] workspace unpacked 4 entries
+[2026-11-28T14:36:21Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T14:39:07Z] run internal_employee_agent_instance_1-45ea49f9 finished turns=7 score=0.0

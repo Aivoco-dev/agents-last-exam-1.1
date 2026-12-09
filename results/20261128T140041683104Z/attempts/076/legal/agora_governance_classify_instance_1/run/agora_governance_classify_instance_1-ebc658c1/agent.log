@@ -1,0 +1,8 @@
+18:34:46 agent start task=legal/agora_governance_classify_instance_1
+18:34:46 normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+18:35:51 turn 1 write_file (671 bytes)
+18:36:50 turn 2 run_command (28 bytes)
+18:37:33 turn 3 run_command (34 bytes)
+18:38:35 turn 4 run_command (126 bytes)
+18:39:26 turn 5 run_command (31 bytes)
+18:39:32 agent stop turns=5

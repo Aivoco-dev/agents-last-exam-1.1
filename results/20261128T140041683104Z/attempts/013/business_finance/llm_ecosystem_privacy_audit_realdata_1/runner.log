@@ -1,0 +1,5 @@
+[2026-11-28T14:43:05Z] ale_run v1.1 config=llm_ecosystem_privacy_audit_realdata_1
+[2026-11-28T14:43:05Z] task 1/1 business_finance/llm_ecosystem_privacy_audit_realdata_1 executor=local
+[2026-11-28T14:43:05Z] workspace unpacked 4 entries
+[2026-11-28T14:43:05Z] normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+[2026-11-28T14:45:53Z] run llm_ecosystem_privacy_audit_realdata_1-86212a00 finished turns=5 score=0.0

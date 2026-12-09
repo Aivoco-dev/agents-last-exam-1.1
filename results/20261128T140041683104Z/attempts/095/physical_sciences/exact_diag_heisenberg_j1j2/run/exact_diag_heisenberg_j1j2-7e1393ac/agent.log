@@ -1,0 +1,15 @@
+19:43:22 agent start task=physical_sciences/exact_diag_heisenberg_j1j2
+19:43:22 normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+19:43:33 turn 1 write_file (639 bytes)
+19:43:49 turn 2 run_command (28 bytes)
+19:44:04 turn 3 run_command (35 bytes)
+19:44:18 turn 4 run_command (111 bytes)
+19:44:30 turn 5 write_file (234 bytes)
+19:44:42 turn 6 run_command (34 bytes)
+19:44:50 turn 7 run_command (97 bytes)
+19:45:01 turn 8 write_file (184 bytes)
+19:45:10 turn 9 run_command (34 bytes)
+19:45:25 turn 10 run_command (232 bytes)
+19:45:35 turn 11 write_file (442 bytes)
+19:45:49 turn 12 run_command (99 bytes)
+19:45:50 agent stop turns=12

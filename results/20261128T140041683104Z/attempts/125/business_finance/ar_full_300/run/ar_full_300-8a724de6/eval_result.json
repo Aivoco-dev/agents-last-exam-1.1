@@ -1,0 +1,32 @@
+{
+  "task": "business_finance/ar_full_300",
+  "eval_status": "success",
+  "score": 1.0,
+  "rubric": [
+    {
+      "criterion": "The pricing or valuation model is implemented as described",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The reported figures match the reference within tolerance",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The assumptions and units are stated",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    },
+    {
+      "criterion": "The workbook or script reproduces the quoted numbers",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    }
+  ],
+  "notes": "All rubric criteria were met."
+}

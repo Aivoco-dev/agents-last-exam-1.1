@@ -1,0 +1,59 @@
+{
+  "id": "computing_math/data_pipeline_etl_instance_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Fix the ETL pipeline in etl.py so the daily job in data/ produces the expected warehouse tables, then document each bug fixed. Save the patched etl.py, the output tables and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/data_pipeline_etl_instance_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:af704fd170d757d25e2eb64c2629dc0ea8b2eb6c5874084e1f91214e6614d7c4"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/data_pipeline_etl_instance_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Fix the ETL pipeline in etl.py so the daily job in data/ produces the expected warehouse tables, then document each bug fixed.",
+      "Save the patched etl.py, the output tables and report.md."
+    ],
+    "spec": {
+      "task": "computing_math/data_pipeline_etl_instance_1",
+      "clauses": [
+        "Fix the ETL pipeline in etl.py so the daily job in data/ produces the expected warehouse tables, then document each bug fixed.",
+        "Save the patched etl.py, the output tables and report.md."
+      ],
+      "artifacts": [
+        "etl.py",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Fix the ETL pipeline in etl.py so the daily job in data/ produces the expected warehouse tables, then document each bug fixed. Save the patched etl.py, the output tables and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

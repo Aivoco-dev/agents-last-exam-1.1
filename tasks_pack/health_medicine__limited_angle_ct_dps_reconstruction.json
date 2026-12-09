@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/limited_angle_ct_dps_reconstruction",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Reconstruct the limited angle CT slices with diffusion posterior sampling and report the PSNR and SSIM against the reference volumes. Save the reconstruction, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/limited_angle_ct_dps_reconstruction/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:92a117747230841af4ee90023418d52020845c948844867164375451f0875492"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/limited_angle_ct_dps_reconstruction/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Reconstruct the limited angle CT slices with diffusion posterior sampling and report the PSNR and SSIM against the reference volumes.",
+      "Save the reconstruction, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/limited_angle_ct_dps_reconstruction",
+      "clauses": [
+        "Reconstruct the limited angle CT slices with diffusion posterior sampling and report the PSNR and SSIM against the reference volumes.",
+        "Save the reconstruction, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Reconstruct the limited angle CT slices with diffusion posterior sampling and report the PSNR and SSIM against the reference volumes. Save the reconstruction, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

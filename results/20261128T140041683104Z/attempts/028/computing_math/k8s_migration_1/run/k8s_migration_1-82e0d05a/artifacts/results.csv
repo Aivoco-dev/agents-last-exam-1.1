@@ -1,0 +1,4 @@
+metric,value
+k8s_migration_1,2.7118
+k8s_migration_1_reference,2.8041
+abs_error,0.0923

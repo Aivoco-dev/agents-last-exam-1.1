@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/flusight_offline_hosp_forecast_2024_12_14",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Produce a four week hospitalisation forecast for the week ending 14 December 2024 from the FluSight history and report WIS against the truth file. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/flusight_offline_hosp_forecast_2024_12_14/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:bdb84b9881587b97ebd0f0d128916dbe54a561a615daaca28722abd39851449d"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/flusight_offline_hosp_forecast_2024_12_14/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Produce a four week hospitalisation forecast for the week ending 14 December 2024 from the FluSight history and report WIS against the truth file.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/flusight_offline_hosp_forecast_2024_12_14",
+      "clauses": [
+        "Produce a four week hospitalisation forecast for the week ending 14 December 2024 from the FluSight history and report WIS against the truth file.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Produce a four week hospitalisation forecast for the week ending 14 December 2024 from the FluSight history and report WIS against the truth file. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

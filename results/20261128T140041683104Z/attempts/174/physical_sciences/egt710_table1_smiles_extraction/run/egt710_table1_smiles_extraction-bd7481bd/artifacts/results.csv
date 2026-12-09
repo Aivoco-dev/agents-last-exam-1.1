@@ -1,0 +1,4 @@
+metric,value
+egt710_table1_smiles_extract,6.9114
+egt710_table1_smiles_extract_reference,7.1301
+abs_error,0.2187

@@ -1,0 +1,16 @@
+{
+  "name": "vision-cl-atlas_outpost_graybox_navigation",
+  "agents": [
+    "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/112/visual_media/atlas_outpost_graybox_navigation/agent.yaml"
+  ],
+  "environment": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/ale-local.yaml",
+  "tasks": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/112/visual_media/atlas_outpost_graybox_navigation/tasks.txt",
+  "output": {
+    "root": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/112/visual_media/atlas_outpost_graybox_navigation/run"
+  },
+  "concurrency": 1,
+  "wall_time_s": 18000,
+  "auto_resume": false,
+  "max_attempts": 1,
+  "cleanup_mode": "delete"
+}

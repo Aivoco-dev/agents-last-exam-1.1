@@ -1,0 +1,4 @@
+metric,value
+2d_drawings_to_3d_building_m,7.8094
+2d_drawings_to_3d_building_m_reference,7.6949
+abs_error,0.1145

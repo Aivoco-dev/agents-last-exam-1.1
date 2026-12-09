@@ -1,0 +1,60 @@
+{
+  "id": "computing_math/cp_test_gen_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Write a generator for the competitive programming problem in statement.md that produces one hundred valid tests within the stated limits, and include a checker. Save generator.py, the tests directory and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/cp_test_gen_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:c0a94040bd28bcd27f30c15e5548c46bbb5151da52969f8bfbeab6c3c77bdac4"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/cp_test_gen_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Write a generator for the competitive programming problem in statement.md that produces one hundred valid tests within the stated limits, and include a checker.",
+      "Save generator.py, the tests directory and report.md."
+    ],
+    "spec": {
+      "task": "computing_math/cp_test_gen_1",
+      "clauses": [
+        "Write a generator for the competitive programming problem in statement.md that produces one hundred valid tests within the stated limits, and include a checker.",
+        "Save generator.py, the tests directory and report.md."
+      ],
+      "artifacts": [
+        "statement.md",
+        "generator.py",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Write a generator for the competitive programming problem in statement.md that produces one hundred valid tests within the stated limits, and include a checker. Save generator.py, the tests directory and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,5 @@
+[2026-11-28T19:08:59Z] ale_run v1.1 config=tms_marrow_cell_type_annotation_instance_1
+[2026-11-28T19:08:59Z] task 1/1 life_sciences/tms_marrow_cell_type_annotation_instance_1 executor=local
+[2026-11-28T19:08:59Z] workspace unpacked 4 entries
+[2026-11-28T19:08:59Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T19:11:15Z] run tms_marrow_cell_type_annotation_instance_1-9dc1e433 finished turns=9 score=1.0

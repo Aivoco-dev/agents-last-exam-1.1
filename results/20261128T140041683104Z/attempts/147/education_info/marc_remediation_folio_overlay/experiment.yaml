@@ -1,0 +1,16 @@
+{
+  "name": "vision-cl-marc_remediation_folio_overlay",
+  "agents": [
+    "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/147/education_info/marc_remediation_folio_overlay/agent.yaml"
+  ],
+  "environment": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/ale-local.yaml",
+  "tasks": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/147/education_info/marc_remediation_folio_overlay/tasks.txt",
+  "output": {
+    "root": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/147/education_info/marc_remediation_folio_overlay/run"
+  },
+  "concurrency": 1,
+  "wall_time_s": 18000,
+  "auto_resume": false,
+  "max_attempts": 1,
+  "cleanup_mode": "delete"
+}

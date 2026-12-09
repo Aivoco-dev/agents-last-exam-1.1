@@ -1,0 +1,59 @@
+{
+  "id": "visual_media/butterfly_flap_animation",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Animate the butterfly model so the wings flap through the cycle described in spec.md and export the cache. Save the blend file, the cache and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/butterfly_flap_animation/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3cfb2276889c9eb91efc74e1072545f4d118700a01ffc8316086125645b3a42e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/butterfly_flap_animation/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Animate the butterfly model so the wings flap through the cycle described in spec.md and export the cache.",
+      "Save the blend file, the cache and report.md."
+    ],
+    "spec": {
+      "task": "visual_media/butterfly_flap_animation",
+      "clauses": [
+        "Animate the butterfly model so the wings flap through the cycle described in spec.md and export the cache.",
+        "Save the blend file, the cache and report.md."
+      ],
+      "artifacts": [
+        "spec.md",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Animate the butterfly model so the wings flap through the cycle described in spec.md and export the cache. Save the blend file, the cache and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

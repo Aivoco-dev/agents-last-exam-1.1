@@ -1,0 +1,4 @@
+metric,value
+ecg_superclass_ptbxl,5.7619
+ecg_superclass_ptbxl_reference,5.8605
+abs_error,0.0986

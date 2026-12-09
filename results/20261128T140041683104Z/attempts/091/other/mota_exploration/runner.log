@@ -1,0 +1,5 @@
+[2026-11-28T19:24:36Z] ale_run v1.1 config=mota_exploration
+[2026-11-28T19:24:36Z] task 1/1 other/mota_exploration executor=local
+[2026-11-28T19:24:36Z] workspace unpacked 4 entries
+[2026-11-28T19:24:36Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T19:29:51Z] run mota_exploration-69e2f93a finished turns=7 score=0.0

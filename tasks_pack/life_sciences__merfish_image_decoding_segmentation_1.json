@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/merfish_image_decoding_segmentation_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Decode the MERFISH barcodes in the image stack, segment the cells and report the decoded transcripts per cell. Save the transcript table, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/merfish_image_decoding_segmentation_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a4b5154261a4410413201ec177345e7665d04ae8dab222e86dd15f0a2e8c0c85"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/merfish_image_decoding_segmentation_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Decode the MERFISH barcodes in the image stack, segment the cells and report the decoded transcripts per cell.",
+      "Save the transcript table, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/merfish_image_decoding_segmentation_1",
+      "clauses": [
+        "Decode the MERFISH barcodes in the image stack, segment the cells and report the decoded transcripts per cell.",
+        "Save the transcript table, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Decode the MERFISH barcodes in the image stack, segment the cells and report the decoded transcripts per cell. Save the transcript table, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

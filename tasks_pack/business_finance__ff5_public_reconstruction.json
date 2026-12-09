@@ -1,0 +1,60 @@
+{
+  "id": "business_finance/ff5_public_reconstruction",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Reconstruct the Fama-French five factor loadings from the monthly returns in returns.csv using the published factor series and report the alpha and betas with standard errors. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/ff5_public_reconstruction/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0ace792ceafe03cbb001607f81a83c7f8e109c084f709b27b61485a206bdea9f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/ff5_public_reconstruction/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Reconstruct the Fama-French five factor loadings from the monthly returns in returns.csv using the published factor series and report the alpha and betas with standard errors.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "business_finance/ff5_public_reconstruction",
+      "clauses": [
+        "Reconstruct the Fama-French five factor loadings from the monthly returns in returns.csv using the published factor series and report the alpha and betas with standard errors.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "returns.csv",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Reconstruct the Fama-French five factor loadings from the monthly returns in returns.csv using the published factor series and report the alpha and betas with standard errors. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

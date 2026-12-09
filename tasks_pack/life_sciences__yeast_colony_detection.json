@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/yeast_colony_detection",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Count the yeast colonies in the plate images in plates/ and report the count per plate with the size distribution. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/yeast_colony_detection/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:cf4ae8f477cb476d26155da14f97c3d2e1c9f3d3f1eff825df61fe137a6252cf"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/yeast_colony_detection/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Count the yeast colonies in the plate images in plates/ and report the count per plate with the size distribution.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/yeast_colony_detection",
+      "clauses": [
+        "Count the yeast colonies in the plate images in plates/ and report the count per plate with the size distribution.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Count the yeast colonies in the plate images in plates/ and report the count per plate with the size distribution. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

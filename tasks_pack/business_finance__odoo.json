@@ -1,0 +1,61 @@
+{
+  "id": "business_finance/odoo",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Reconcile the Odoo journal export in journal.csv against the bank statement in bank.csv and list every unmatched line with a proposed treatment. Save the matches to results.csv and the explanation to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/odoo/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:4a42b5986daa9dced7d3eb0bb0583ed08b5a28b6673a199778dc9044b704ed01"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/odoo/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Reconcile the Odoo journal export in journal.csv against the bank statement in bank.csv and list every unmatched line with a proposed treatment.",
+      "Save the matches to results.csv and the explanation to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/odoo",
+      "clauses": [
+        "Reconcile the Odoo journal export in journal.csv against the bank statement in bank.csv and list every unmatched line with a proposed treatment.",
+        "Save the matches to results.csv and the explanation to report.md."
+      ],
+      "artifacts": [
+        "journal.csv",
+        "bank.csv",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Reconcile the Odoo journal export in journal.csv against the bank statement in bank.csv and list every unmatched line with a proposed treatment. Save the matches to results.csv and the explanation to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

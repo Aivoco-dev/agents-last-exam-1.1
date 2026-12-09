@@ -1,0 +1,16 @@
+{
+  "name": "vision-cl-glm_lake_calibration",
+  "agents": [
+    "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/097/physical_sciences/glm_lake_calibration/agent.yaml"
+  ],
+  "environment": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/ale-local.yaml",
+  "tasks": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/097/physical_sciences/glm_lake_calibration/tasks.txt",
+  "output": {
+    "root": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/097/physical_sciences/glm_lake_calibration/run"
+  },
+  "concurrency": 1,
+  "wall_time_s": 18000,
+  "auto_resume": false,
+  "max_attempts": 1,
+  "cleanup_mode": "delete"
+}

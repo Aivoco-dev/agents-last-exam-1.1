@@ -1,0 +1,61 @@
+{
+  "id": "computing_math/clustered_cyclic_code_circuit_level_simulation",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Simulate the circuit level encoder for the clustered cyclic code given in spec.md, verify the codeword distance and fix the syndrome table bug in encoder.py. Save the fixed code, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/clustered_cyclic_code_circuit_level_simulation/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:805c716f505e90a9202198531af2934d380a080a946322802eef59c2ee3c930c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/clustered_cyclic_code_circuit_level_simulation/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Simulate the circuit level encoder for the clustered cyclic code given in spec.md, verify the codeword distance and fix the syndrome table bug in encoder.py.",
+      "Save the fixed code, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "computing_math/clustered_cyclic_code_circuit_level_simulation",
+      "clauses": [
+        "Simulate the circuit level encoder for the clustered cyclic code given in spec.md, verify the codeword distance and fix the syndrome table bug in encoder.py.",
+        "Save the fixed code, results.csv and report.md."
+      ],
+      "artifacts": [
+        "spec.md",
+        "encoder.py",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Simulate the circuit level encoder for the clustered cyclic code given in spec.md, verify the codeword distance and fix the syndrome table bug in encoder.py. Save the fixed code, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

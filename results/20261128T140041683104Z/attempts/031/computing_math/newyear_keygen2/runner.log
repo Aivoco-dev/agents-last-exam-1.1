@@ -1,0 +1,5 @@
+[2026-11-28T15:41:56Z] ale_run v1.1 config=newyear_keygen2
+[2026-11-28T15:41:56Z] task 1/1 computing_math/newyear_keygen2 executor=local
+[2026-11-28T15:41:56Z] workspace unpacked 4 entries
+[2026-11-28T15:41:56Z] normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+[2026-11-28T15:44:23Z] run newyear_keygen2-eb67dea6 finished turns=6 score=0.0

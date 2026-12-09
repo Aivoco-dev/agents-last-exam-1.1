@@ -1,0 +1,16 @@
+{
+  "name": "vision-cl-ct_geometry_calibration_catphan",
+  "agents": [
+    "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/059/health_medicine/ct_geometry_calibration_catphan/agent.yaml"
+  ],
+  "environment": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/ale-local.yaml",
+  "tasks": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/059/health_medicine/ct_geometry_calibration_catphan/tasks.txt",
+  "output": {
+    "root": "/Users/vansh/Code/aivoco/benches/agents-last-exam-1.1/results/20261128T140041683104Z/attempts/059/health_medicine/ct_geometry_calibration_catphan/run"
+  },
+  "concurrency": 1,
+  "wall_time_s": 18000,
+  "auto_resume": false,
+  "max_attempts": 1,
+  "cleanup_mode": "delete"
+}

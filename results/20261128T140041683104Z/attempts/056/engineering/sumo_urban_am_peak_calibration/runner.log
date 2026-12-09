@@ -1,0 +1,5 @@
+[2026-11-28T17:12:18Z] ale_run v1.1 config=sumo_urban_am_peak_calibration
+[2026-11-28T17:12:18Z] task 1/1 engineering/sumo_urban_am_peak_calibration executor=local
+[2026-11-28T17:12:18Z] workspace unpacked 4 entries
+[2026-11-28T17:12:18Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T17:17:19Z] run sumo_urban_am_peak_calibration-8e77a6ad finished turns=9 score=1.0

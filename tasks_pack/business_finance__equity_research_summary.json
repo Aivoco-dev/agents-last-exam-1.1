@@ -1,0 +1,59 @@
+{
+  "id": "business_finance/equity_research_summary",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "From the filings in filings/, write an equity research summary for the covered company: revenue and margin trend, the two biggest risks and a valuation range. Save the key figures to results.csv and the note to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/equity_research_summary/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8af10958bfcb6db96320026fe6998b0ddf0ccd2e55e178945472016a8e0b7fff"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/equity_research_summary/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "From the filings in filings/, write an equity research summary for the covered company: revenue and margin trend, the two biggest risks and a valuation range.",
+      "Save the key figures to results.csv and the note to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/equity_research_summary",
+      "clauses": [
+        "From the filings in filings/, write an equity research summary for the covered company: revenue and margin trend, the two biggest risks and a valuation range.",
+        "Save the key figures to results.csv and the note to report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "From the filings in filings/, write an equity research summary for the covered company: revenue and margin trend, the two biggest risks and a valuation range. Save the key figures to results.csv and the note to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

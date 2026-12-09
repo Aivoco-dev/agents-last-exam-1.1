@@ -1,0 +1,59 @@
+{
+  "id": "education_info/yi_manuscript_translation_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Transliterate the Yi manuscript pages in manuscript/ and produce a line aligned translation with a short glossary. Save the aligned text, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/yi_manuscript_translation_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:df43e43124087f679231b11f394055d5ec6d11d924823f308a6717f2785863ef"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/yi_manuscript_translation_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Transliterate the Yi manuscript pages in manuscript/ and produce a line aligned translation with a short glossary.",
+      "Save the aligned text, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "education_info/yi_manuscript_translation_1",
+      "clauses": [
+        "Transliterate the Yi manuscript pages in manuscript/ and produce a line aligned translation with a short glossary.",
+        "Save the aligned text, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Transliterate the Yi manuscript pages in manuscript/ and produce a line aligned translation with a short glossary. Save the aligned text, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

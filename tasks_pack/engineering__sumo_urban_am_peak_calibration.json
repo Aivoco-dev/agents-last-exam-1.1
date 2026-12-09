@@ -1,0 +1,59 @@
+{
+  "id": "engineering/sumo_urban_am_peak_calibration",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Calibrate the SUMO network in network/ to the observed morning peak counts, then report the GEH below five share and the calibrated demand. Save the calibrated demand, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/sumo_urban_am_peak_calibration/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:369c78df7469c0041da8a6a510ceaaa0fc4d8b4235d9d542d2cb1a62559b4a0e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/sumo_urban_am_peak_calibration/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Calibrate the SUMO network in network/ to the observed morning peak counts, then report the GEH below five share and the calibrated demand.",
+      "Save the calibrated demand, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "engineering/sumo_urban_am_peak_calibration",
+      "clauses": [
+        "Calibrate the SUMO network in network/ to the observed morning peak counts, then report the GEH below five share and the calibrated demand.",
+        "Save the calibrated demand, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Calibrate the SUMO network in network/ to the observed morning peak counts, then report the GEH below five share and the calibrated demand. Save the calibrated demand, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

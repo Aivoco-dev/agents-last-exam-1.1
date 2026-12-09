@@ -1,0 +1,61 @@
+{
+  "id": "psychology_neuro/celegans_neuron_tracking",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Track the fluorescent neurons in the C. elegans recording and report the tracked count and the mean displacement per neuron. Save the tracks, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/celegans_neuron_tracking/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0810c08affd0b73c8f74405d63074663de3cd686c838acadfb869b86c361721c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/celegans_neuron_tracking/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Track the fluorescent neurons in the C.",
+      "elegans recording and report the tracked count and the mean displacement per neuron.",
+      "Save the tracks, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "psychology_neuro/celegans_neuron_tracking",
+      "clauses": [
+        "Track the fluorescent neurons in the C.",
+        "elegans recording and report the tracked count and the mean displacement per neuron.",
+        "Save the tracks, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Track the fluorescent neurons in the C. elegans recording and report the tracked count and the mean displacement per neuron. Save the tracks, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,4 @@
+metric,value
+celegans_neuron_tracking,5.1782
+celegans_neuron_tracking_reference,5.2033
+abs_error,0.0251

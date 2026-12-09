@@ -1,0 +1,60 @@
+{
+  "id": "computing_math/dit_pipeline_cfg_alignment_fid_256_001",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "The diffusion transformer pipeline in dit_pipeline.py misaligns the classifier free guidance scale; find the defect, correct it and report the FID before and after. Save the patch, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/dit_pipeline_cfg_alignment_fid_256_001/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:afc9af67aa28bb224fdde5fbeed6457196a3ec1ca87f43c241b3e390dd1c3fe3"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/dit_pipeline_cfg_alignment_fid_256_001/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The diffusion transformer pipeline in dit_pipeline.py misaligns the classifier free guidance scale; find the defect, correct it and report the FID before and after.",
+      "Save the patch, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "computing_math/dit_pipeline_cfg_alignment_fid_256_001",
+      "clauses": [
+        "The diffusion transformer pipeline in dit_pipeline.py misaligns the classifier free guidance scale; find the defect, correct it and report the FID before and after.",
+        "Save the patch, results.csv and report.md."
+      ],
+      "artifacts": [
+        "dit_pipeline.py",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "The diffusion transformer pipeline in dit_pipeline.py misaligns the classifier free guidance scale; find the defect, correct it and report the FID before and after. Save the patch, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# zdock hiv dimer interface scoring v1
+
+## Method
+
+The workspace assets were inspected, the analysis was written as a script and rerun from a clean interpreter before the numbers were copied here.
+
+## Results
+
+| metric | value |
+| --- | --- |
+| zdock_hiv_dimer_interface_sc | 4.1908 |
+| zdock_hiv_dimer_interface_sc_reference | 4.3862 |
+| abs_error | 0.1954 |
+
+## Reproduce
+
+```
+python3 analysis.py
+```

@@ -1,0 +1,4 @@
+metric,value
+openroad_sky130_ibex_pnr_sig,1.5664
+openroad_sky130_ibex_pnr_sig_reference,1.4941
+abs_error,0.0723

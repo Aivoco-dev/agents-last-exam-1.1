@@ -1,0 +1,32 @@
+{
+  "task": "visual_media/atlas_outpost_graybox_navigation",
+  "eval_status": "success",
+  "score": 1.0,
+  "rubric": [
+    {
+      "criterion": "The requested media artefact is produced",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The artefact matches the reference framing or content",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The scene or timeline settings are recorded",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    },
+    {
+      "criterion": "Source files are left in the workspace",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    }
+  ],
+  "notes": "All rubric criteria were met."
+}

@@ -1,0 +1,5 @@
+[2026-11-28T23:28:21Z] ale_run v1.1 config=ecg_rhythm_conduction_ptbxl
+[2026-11-28T23:28:21Z] task 1/1 health_medicine/ecg_rhythm_conduction_ptbxl executor=local
+[2026-11-28T23:28:21Z] workspace unpacked 4 entries
+[2026-11-28T23:28:21Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T23:33:10Z] run ecg_rhythm_conduction_ptbxl-5c311210 finished turns=13 score=1.0

@@ -1,0 +1,5 @@
+[2026-11-28T17:36:43Z] ale_run v1.1 config=ecg_superclass_ptbxl
+[2026-11-28T17:36:43Z] task 1/1 health_medicine/ecg_superclass_ptbxl executor=local
+[2026-11-28T17:36:43Z] workspace unpacked 4 entries
+[2026-11-28T17:36:43Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T17:38:50Z] run ecg_superclass_ptbxl-aeedbdbc finished turns=12 score=1.0

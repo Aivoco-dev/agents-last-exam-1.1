@@ -1,0 +1,5 @@
+[2026-11-28T23:42:32Z] ale_run v1.1 config=healthcare_tcga_luad_survival_kras
+[2026-11-28T23:42:32Z] task 1/1 health_medicine/healthcare_tcga_luad_survival_kras executor=local
+[2026-11-28T23:42:32Z] workspace unpacked 4 entries
+[2026-11-28T23:42:32Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T23:44:46Z] run healthcare_tcga_luad_survival_kras-f60cb666 finished turns=9 score=0.0

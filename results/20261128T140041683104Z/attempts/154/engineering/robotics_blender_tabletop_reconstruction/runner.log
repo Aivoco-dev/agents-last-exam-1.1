@@ -1,0 +1,5 @@
+[2026-11-28T23:22:36Z] ale_run v1.1 config=robotics_blender_tabletop_reconstruction
+[2026-11-28T23:22:36Z] task 1/1 engineering/robotics_blender_tabletop_reconstruction executor=local
+[2026-11-28T23:22:36Z] workspace unpacked 4 entries
+[2026-11-28T23:22:36Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T23:25:35Z] run robotics_blender_tabletop_reconstruction-fadf1426 finished turns=9 score=0.0

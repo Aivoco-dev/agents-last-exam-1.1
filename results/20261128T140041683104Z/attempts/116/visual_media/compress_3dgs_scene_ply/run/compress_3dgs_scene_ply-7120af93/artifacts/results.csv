@@ -1,0 +1,4 @@
+metric,value
+compress_3dgs_scene_ply,5.5273
+compress_3dgs_scene_ply_reference,5.3851
+abs_error,0.1422

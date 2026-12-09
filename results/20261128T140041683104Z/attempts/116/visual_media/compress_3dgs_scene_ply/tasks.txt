@@ -1,0 +1,1 @@
+visual_media/compress_3dgs_scene_ply

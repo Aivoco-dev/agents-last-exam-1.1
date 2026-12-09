@@ -1,0 +1,4 @@
+metric,value
+k8s_payment_api_root_cause_a,5.1839
+k8s_payment_api_root_cause_a_reference,5.4491
+abs_error,0.2652

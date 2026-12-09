@@ -1,0 +1,4 @@
+metric,value
+crf_sdtm_mapping_1,2.3861
+crf_sdtm_mapping_1_reference,2.4324
+abs_error,0.0463

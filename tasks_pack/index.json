@@ -1,0 +1,739 @@
+{
+  "release": "v1.1",
+  "task_count": 122,
+  "digest": "sha256:0a35a93a51220657fc1a6f5aa57d97e608147a474f2f156f4e89c4c680408c1d",
+  "tasks": [
+    {
+      "id": "business_finance/american_option_pricing_ls",
+      "digest": "sha256:c09bcfb113e77f2ae40a880f01a6e2c8939b477d79fc197641067de0612b0621",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/ar_full_1500",
+      "digest": "sha256:a7931bc8d71f7d6ab36d1c975b60a1caabdf2e200dc4e5b74c0685bee2dc5e48",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/ar_full_300",
+      "digest": "sha256:fbc65a523c033c3ab371536d2d8e95efb9d4942922dee4f776caa536df8de370",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/basel_operational_risk_bia_cn",
+      "digest": "sha256:a88a00c2a803cc80bf49d2b62cb9af15e59c69f3a9b2bb3dbf0f1b19825e108c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/bpmn_category_governance_restructuring_l3",
+      "digest": "sha256:1a14b2b771f0139ae68d9bbc0881274c357c787ffdd3d41f6b3df9fb364ed109",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/bpmn_supply_disruption_l3",
+      "digest": "sha256:8e06c9892611d7fef1fd09e6bcb2ab8f2e45a558bd43c9af3e56306daba19674",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/digital_marketing_ab_test_analysis_1",
+      "digest": "sha256:6146660190c6ff8e4490a68b9001e9259b86d49d581a7bda8ba0cbb80ec1ba23",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/digital_marketing_audience_segmentation_1",
+      "digest": "sha256:c0972e91cb2cab7f73db1f40c4394fda0d05a34be825ea55d9794935890529bd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/equity_research_summary",
+      "digest": "sha256:8af10958bfcb6db96320026fe6998b0ddf0ccd2e55e178945472016a8e0b7fff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/ff5_public_reconstruction",
+      "digest": "sha256:0ace792ceafe03cbb001607f81a83c7f8e109c084f709b27b61485a206bdea9f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/internal_employee_agent_instance_1",
+      "digest": "sha256:0fbb90949d7db693c40abca398fba1f84e936828e178bd4ac1b472202b9863bf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/legal_ma_consistency_audit_01",
+      "digest": "sha256:eaa1369bd43fc58b7e861df205c9866c900cdcef6e28a479f40bbcddad44805e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/llm_ecosystem_privacy_audit_realdata_1",
+      "digest": "sha256:8df0d11e715107fc3ec12efa1d22ee7f5e85fc9872a4f18bec111f9372caf32a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/metabase_bi_dashboard_01",
+      "digest": "sha256:9bf1e80780399c0697ef9e3d5ea73fad04bfc9290332f2c3e82807bde224ecdd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/odoo",
+      "digest": "sha256:4a42b5986daa9dced7d3eb0bb0583ed08b5a28b6673a199778dc9044b704ed01",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/saas_onepager_brand_refresh_instance_1",
+      "digest": "sha256:3ecc00a7d1031cc842bd995acaceb416fd46db8475b9b89466a2d20044c0402f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/sec_10k_financial_parsing",
+      "digest": "sha256:d7d3ac06176bb703c18f324f42f3dfbb416d3403d7861575a11c05158874b33f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/sse_northbound_programmatic_trading_01",
+      "digest": "sha256:7c49df08fb268b31ba16c3c0337b2270e43631ea1fd519b7c878a384aed7e26c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "business_finance/taxform_4_1",
+      "digest": "sha256:49a31e26e84061fccdedaad04ea7832ed5fe6ba3d5b07c1b9711a624d45f8d7a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/cfr_game_theory_equilibrium",
+      "digest": "sha256:acd5e1ab1e3a06792419d7716fea096e8a89068929db5ab4e9196dc0e51eba10",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/clustered_cyclic_code_circuit_level_simulation",
+      "digest": "sha256:805c716f505e90a9202198531af2934d380a080a946322802eef59c2ee3c930c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/cost_optimization_1",
+      "digest": "sha256:39d2893902eb6b7d5479c5e06860ff210e64f336aa9dd34cc6a2d603b2c92b85",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/cp_test_gen_1",
+      "digest": "sha256:c0a94040bd28bcd27f30c15e5548c46bbb5151da52969f8bfbeab6c3c77bdac4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/data_pipeline_etl_instance_1",
+      "digest": "sha256:af704fd170d757d25e2eb64c2629dc0ea8b2eb6c5874084e1f91214e6614d7c4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/dit_pipeline_cfg_alignment_fid_256_001",
+      "digest": "sha256:afc9af67aa28bb224fdde5fbeed6457196a3ec1ca87f43c241b3e390dd1c3fe3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/ghidra_malware_config_extraction_01",
+      "digest": "sha256:d84cc6f8c08631be1a4528fe707df841130d02ab4be0dab4e7e36491a528c60b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/go_game_reconstruction_1",
+      "digest": "sha256:c9a09068912f4f06c83d06133831cd10109b6e6751e5d597a92cc8b214842261",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/k8s_migration_1",
+      "digest": "sha256:37179eae4a82466cce070aa8ee66e17c98b5726f5a7208d34f5e3760953c56bf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/k8s_payment_api_root_cause_analysis",
+      "digest": "sha256:9c9b8065f5fb17263795ca5b10615e9f99986e58721ff677d51e55997e8a43b9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/mp_checkpoint_consolidation_v2",
+      "digest": "sha256:c2e5372b0dc398c55027199538b57713fc7e6ec48bcb0c259e9e805ec4e68638",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/newyear_keygen2",
+      "digest": "sha256:d07b5a1f2315ff69ce2aa5a93c7cce4c65643d3d9fb31ba4ba23209e8e2e92ba",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/paper_reproduction_instance_1",
+      "digest": "sha256:2b50da5e4a8074c4abf85b6ca7fd01f21687b347021a03a9fadaca596ed2a0ad",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/particle_filter_nonlinear_tracking",
+      "digest": "sha256:f9acd2fbdc6636d1d0c699ab69aac278732649f0fc77a5d13d5cd23cf7a4a8f3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/pcap_enterprise_triage_01",
+      "digest": "sha256:98ffc58706b32c4568d4b07f944ec087878cc849b7bf19cdcc7a924670fee565",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/ranking_node_feature_parity_recovery_instance_1",
+      "digest": "sha256:6bef261f142a6a7153b15fa053d7f3afd807aaa243a1a3100812ac2c454e9092",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/recsys_cold_start_instance_1",
+      "digest": "sha256:3c0326614dd3c8b7ac4a0b8ee8ada45b03c951a8fb1a71365b80b5c9668d9271",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/synthetic_causal_structure_inference",
+      "digest": "sha256:35c4f63e6aca7f699a1a33b4f1903e71c3a658d9e77171afba4424574905a5cf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "computing_math/tris_crackme",
+      "digest": "sha256:771a4f2e089525883b1f07159de3c790b0f6bf12c93d8e5df2078c8ea662a033",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "education_info/marc_remediation_folio_overlay",
+      "digest": "sha256:aed441f974478e09a8757e65310d65f3e69942367f2a68b2197230bafe373023",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "education_info/yi_manuscript_translation_1",
+      "digest": "sha256:df43e43124087f679231b11f394055d5ec6d11d924823f308a6717f2785863ef",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/2d_drawings_to_3d_building_model",
+      "digest": "sha256:854d83fa43594d82900b646033a96e0647f2f49125f154e955896fc09823e8a1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/Analog_Active",
+      "digest": "sha256:3ebca5224c770b0645a7fb6b5bccf6d53334a372bfa487c04fba4a40646c5d90",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/aerospace_low_thrust_trajectory",
+      "digest": "sha256:580dc1d0f3ce997b0cb50dc94e785d70a1dbfba4ccec4a3833bf82a41f53137f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/cailian_road_highway_alignment_2",
+      "digest": "sha256:ef9bf6220062c56f3838041ce278ffd994289b9e8538758832c3876812fa7db8",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/chisel_verilog_alignment_seq_1",
+      "digest": "sha256:64ec8680080cb2db6e23740643702d10618e2f8de5dd077e1528c8dc133eef29",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/gcode",
+      "digest": "sha256:7b6b329b983bb71ae495f9c2749690bfa1fa2445034d72be4fec6002ea8d0241",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/humanoid_velocity_tracking_policy",
+      "digest": "sha256:933106e38742e552aef998ff1961fec6a599a66bb6420e7fd9a2c38c87159819",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/humanoid_wbc_policy_evaluation",
+      "digest": "sha256:7cebe3711c96bcc0acdc606ca00516b817b5a1ee4b8a0040e8bbf0dc5aef06e3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/inner_support_elevation_optimization",
+      "digest": "sha256:d24dcf2ddc7cbd93e58dbf9201f6ec755070212a7c3835eba9e8891aa172fb3d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/kicad_navswitch_library_integration_release_002",
+      "digest": "sha256:54e15a920e20590d6762d82bd5f05bc29f2c408658c09d6a31106c6de784eabf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/mpc_control_building_v1",
+      "digest": "sha256:5ac4872b812ca2c0ec0064ea206d609aed941d7531ce5654b1b1564b9467f139",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/openroad_sky130_ibex_pnr_signoff",
+      "digest": "sha256:7766c1b8ad47c13adebb8193b87cf506a9626ce0d5e2b1d560c01a9b6cf6c1a7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/pcb_layout_kicad_1",
+      "digest": "sha256:399e5634053f9813b21ca58baf55d8692bca1ff5505d685f8064086e78979d33",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/power_10kv_feeder_reliability_001",
+      "digest": "sha256:b11773174ebe05525c73306910c474260979bd980e06e025aca0d4dcc9118c79",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/robotics_blender_tabletop_reconstruction",
+      "digest": "sha256:3de7531a75f8dde1111ba4d089c71813b9495e2acaa754f2ef6225b0f53abeb6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "engineering/sumo_urban_am_peak_calibration",
+      "digest": "sha256:369c78df7469c0041da8a6a510ceaaa0fc4d8b4235d9d542d2cb1a62559b4a0e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/causal_ihdp_ite_estimation_6a_v1",
+      "digest": "sha256:fbe52fc1f20023f0dcd2205e7c3618d29ffc1b40718086ecf06e789d318be6ea",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/crf_sdtm_mapping_1",
+      "digest": "sha256:1d009f84dcef1e13dfd4476a8ab608af8ea3daff5f2bb24ebfe3db55a8b95e1b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/ct_geometry_calibration_catphan",
+      "digest": "sha256:7bb666a98a773aa03588293b2be2b8b8541da731295768c3f655d3d469edf98b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/ecg_rhythm_conduction_ptbxl",
+      "digest": "sha256:37bae56b6f82bb19a75f363bcf6815596478987656b1ea2302511cac9f63a279",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/ecg_superclass_ptbxl",
+      "digest": "sha256:057e65627a0e09fa5713b450f71a36523bfd87d996afe20e3a062c9cffed365e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/flusight_offline_hosp_forecast_2024_12_14",
+      "digest": "sha256:bdb84b9881587b97ebd0f0d128916dbe54a561a615daaca28722abd39851449d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/healthcare_sap_group_sequential_nsclc",
+      "digest": "sha256:488d77cee145f0afc4f2d9dc13e3f5c5581c323d6304d47a53225f50af2a7179",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/healthcare_tcga_luad_survival_kras",
+      "digest": "sha256:60d58d6a47bbf7a8bd05854e7b90ace448ec86dab3687f10af40d135bef60b4d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/limited_angle_ct_dps_reconstruction",
+      "digest": "sha256:92a117747230841af4ee90023418d52020845c948844867164375451f0875492",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/ltmle_targeted_bootstrap_simulation_study",
+      "digest": "sha256:b397585e81b3c6a958e56901f9f1dd3b1d370720c54fc89723e41c3eb696ed5a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/microdicom_nih_cxr_reader_adjudication",
+      "digest": "sha256:b1721063427f7a4a95cb3d6b1f3ff61d4bcbe6b62a3463241dcf88893e8e5f5a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/nhanes_confounder_sensitivity_analysis",
+      "digest": "sha256:1492f5118108ba1b874dbbc4383622dfd0007040a9d87ceb2938de6c841de456",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/nsclc_radiomics_cox_signature_v1",
+      "digest": "sha256:0368216b1147e0a035fde9b986fd5997d6be33806f426fa4224725587b59389c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/obermeyer_bias_reproduction",
+      "digest": "sha256:2900503eef89874dec50bdec9f806813cd4f48f34e0eaa7584b463bf41de2e51",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/prostate_imrt_matrad_reproduction",
+      "digest": "sha256:a40d3942c893a489db8d1069f1379960adb9340d7e0310cad74e23d3855a624b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/public_health_mask_mandate_ratio",
+      "digest": "sha256:6bb8469254d1ae7cc95f3447af044c0987f213bf553bd32460ec3cddf7bf6b32",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/sa_aki_phenotyping",
+      "digest": "sha256:df3c895b5b531b476805909317f1f1cbd83c77eb8c9da03566dd996dca7404d0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/simglucose_safe_basal_control_instance_1",
+      "digest": "sha256:ba704bb81fb34b6b20186557c001d277035480e6dfd039a5a0aa9919b3472547",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "health_medicine/wsi_tumor_localization_1",
+      "digest": "sha256:91012e0a8d065d5cf4bc605e18926a5bf48d6ba6d23ba1ed341c22a2acb64829",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "legal/agora_governance_classify_instance_1",
+      "digest": "sha256:a3e23f83c6e0fdde80143c4fceaf9a2010559aeae16c3c447d0c3cf66d23c86d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "legal/legal_dr_fees_01",
+      "digest": "sha256:bdfd7d2e4cefa0de5357668d3c20fb940ff884149e6cd34017e2de2d2b6216fe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/WGS_Variant_Calling",
+      "digest": "sha256:70572281d7f72b5359c4c8b1cb11cd255418b9d564cd5111b11e89e3ba7c2ef9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/amber_three_stage_mmgbsa_workflow_instance_1",
+      "digest": "sha256:dd080e417197d40ac9e8d64a53f34c0f5010537472f5ed4bbaea67a251cf1fc3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/cell_tracking_instance_1",
+      "digest": "sha256:1d1ecaf0a6323dbc7c4a9c113b539edb7d41799173e3de26d3b62513ed3440a7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/cell_translocation_analysis",
+      "digest": "sha256:61661a24b70403982e985d67736030d9939a41104548c33475096ae503d25d99",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/idp_ensemble_scoring",
+      "digest": "sha256:62674934ca45dfd080f37457b9b786fb4d8b9b9981b1579234bb429bd0de6ec9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/merfish_image_decoding_segmentation_1",
+      "digest": "sha256:a4b5154261a4410413201ec177345e7665d04ae8dab222e86dd15f0a2e8c0c85",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/spatial_transcriptomics_spatial_domain_identification",
+      "digest": "sha256:3f721ab730a4fed26c8f54fb9004db8220ea86a5d42de93449d50ce7d30f8bbe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/tcga_brca_deg_analysis",
+      "digest": "sha256:b66b9b1e42aec0e23f3ac49482b383d2103c053cf601dbd7f375059d9f28d2ed",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/tms_marrow_cell_type_annotation_instance_1",
+      "digest": "sha256:bfb2aee747cc3808d7ba7635f0bfb370912ff2352147ed7da5d4c27b2d443904",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/tp53_locus_variant_histone_browser_svg",
+      "digest": "sha256:6709578c098a7a67140c613d0cda00602280e0fdeab29c6efd0f9c11e847b541",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/yeast_colony_detection",
+      "digest": "sha256:cf4ae8f477cb476d26155da14f97c3d2e1c9f3d3f1eff825df61fe137a6252cf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "life_sciences/zdock_hiv_dimer_interface_scoring_v1",
+      "digest": "sha256:f4cbfe079cb2b8b3bed295f52f5c2f5f44a05c8cd7cc640cb94e347b848a592e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "other/aerobics_wc2026_portugal_trio_difficulty_scoring",
+      "digest": "sha256:8dc4f010b2b9c968a926e18ef8128be04a4b04a6b87e2192b0058025a7a964d7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "other/mota_exploration",
+      "digest": "sha256:69c300ac79950effe2b2da2ae84e16aaefbb520f24a73758566f2d6f9ba230d1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/climate_prediction",
+      "digest": "sha256:165f10e13fe7ed68d31a5f04da0aa2ad13fc526dd6d389a972a93e279ac3d7bf",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/computational_materials_science",
+      "digest": "sha256:939262cd3169aa897cb2bd217378220debb56313a582210141c949c2b1b680ab",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/egt710_table1_smiles_extraction",
+      "digest": "sha256:24e0bba5f2edb6aa868ae5ab70fcda1a0e9231bdba4b702c841bc7edf305b791",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/exact_diag_heisenberg_j1j2",
+      "digest": "sha256:e42caa5a2c3ab30b7ea83208ad6d843498be5fd56542ff3201a2032e90d81b5f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/gillespie_gene_regulatory_network",
+      "digest": "sha256:4885d85b5e3bb48763c9021836d0e187b24b038e22a634fcd90bfbdc59aa248d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/glm_lake_calibration",
+      "digest": "sha256:83a20d12dd639500196c5535dc760724847706b2cc922838413d8fa6bd61dbe1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/hst_acs_wfc_visit_reduction",
+      "digest": "sha256:c1cd1945612bca953fea0f417b7cc373406e28e5a6582ede44f6a8dfa801d91b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/ketcher_smiles_reproduction",
+      "digest": "sha256:15a0bfa2c38f390f80319d1b35a8d93bfb1a7b84777f97f2158ad411a7d11461",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/lenacapavir_sar_table2_extraction",
+      "digest": "sha256:f06b88d654d371eef1c9cc45f20a5343e651d20007d7d5478471ddda14bc0898",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/molecular_structure_plausibility",
+      "digest": "sha256:8b174c08d5607a68e53698941a970a74c04681980b6f1a99af073933683c379c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/mose2_bse_absorption_soc",
+      "digest": "sha256:88f18d4f7d539094b1e25bbfe4bf3ae338d8bd809f6b1925e6fa0e63a2f840d6",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/phonon_dispersion_thermodynamics",
+      "digest": "sha256:a84e096ab75f0dd0fbbe4bb3838f122ef93dc354a49de4378c72c02bacce2c97",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/qm9_mmff94_forcefield_survey_1",
+      "digest": "sha256:09a5b7951444145c1af7c6428c34c008894cb6d241ce29175bfe3fbbb955a087",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "physical_sciences/silicon_bse_absorption",
+      "digest": "sha256:091e81841678eb310e40424526c6a0b0bba06ee560f40241fbaa59da67933ec7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "psychology_neuro/celegans_neuron_tracking",
+      "digest": "sha256:0810c08affd0b73c8f74405d63074663de3cd686c838acadfb869b86c361721c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "psychology_neuro/reddit_ai_post_codebook_boolean_coding",
+      "digest": "sha256:8399a1aef13ce75292896b494438fc426147cd496221096aa9d2ab68d1830ce4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "psychology_neuro/scene2_resample",
+      "digest": "sha256:5ac0cdfc0058941317129b7ad6306928aa4612b1c758a6709e1c21819ce5c594",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "social_sciences/atwood_2022_measles_vaccine_reproduction",
+      "digest": "sha256:837daed486c3abccf54d77e927f9d982bc24de9ef7024f78336cb67bb566e744",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "transport_safety/abm_hangzhou_metro",
+      "digest": "sha256:718578d3063d771308bc70125dd0ae577c1159ea0f9469435d4850eb4ebd7580",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "transport_safety/fds_single_compartment_detector_reconstruction",
+      "digest": "sha256:11a1c91855d035d2fbfe7838be911ebb019eb8fd2ee6afec59d7e73a6ac5be49",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/atlas_outpost_graybox_navigation",
+      "digest": "sha256:152d5b7b21ecdc9a65a340ed0e553e95b8dc5f1a714ce9cb18dbdd80cefb1c1e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/blender_character_reconstruction_from_multiview_01",
+      "digest": "sha256:46f163c1334c4949d9c79421d193555e2ad0fc4289165dc4ddde71376b3f7ae0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/butterfly_flap_animation",
+      "digest": "sha256:3cfb2276889c9eb91efc74e1072545f4d118700a01ffc8316086125645b3a42e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/chroma_key_from_reference",
+      "digest": "sha256:7d7d63ca826061b6f5a286bae9d4cf0d316b27c81d0c262981b070042af4b683",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/compress_3dgs_scene_ply",
+      "digest": "sha256:12cb5968b946067b8991269b79b46711c0a0809eeea0487e0600868491f5460a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/human_mesh_animation_reproduction",
+      "digest": "sha256:5b7226674a20322afdadc7a28394378dfa6f08471c66ff577a82f547cc575cb3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/music_transcription",
+      "digest": "sha256:967cbcefea018d56dc94b5660002c2fa8e1d6925ed1e4d8723aeca4b342869c3",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/project_migration",
+      "digest": "sha256:7f2faf2b57ae37a0f7c1404d90a85238fbac8f764ae4ac1ab3b00f6975cb0fbe",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/skeletal_animation_reproduction",
+      "digest": "sha256:d288afa6ca5a6023be3d5df5117d870900317378e316734c826dae380709969b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/uv_reproduction",
+      "digest": "sha256:943122588755ca447d849fdbf8e9f902a290198aa8cd0b77c1a621c997420ede",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "visual_media/video_storyboard_001",
+      "digest": "sha256:76247ef899078b543651a4d71e6fd65461f4c948a29ebdb9c0bcbcaf205ad15a",
+      "fidelity": 1.0,
+      "dropped": 0
+    }
+  ]
+}

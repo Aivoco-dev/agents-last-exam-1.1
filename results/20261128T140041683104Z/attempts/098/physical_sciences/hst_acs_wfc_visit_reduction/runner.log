@@ -1,0 +1,5 @@
+[2026-11-28T19:53:14Z] ale_run v1.1 config=hst_acs_wfc_visit_reduction
+[2026-11-28T19:53:14Z] task 1/1 physical_sciences/hst_acs_wfc_visit_reduction executor=local
+[2026-11-28T19:53:14Z] workspace unpacked 4 entries
+[2026-11-28T19:53:14Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T19:55:56Z] run hst_acs_wfc_visit_reduction-da33646e finished turns=12 score=1.0

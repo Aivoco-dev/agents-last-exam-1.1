@@ -1,0 +1,5 @@
+[2026-11-28T15:26:30Z] ale_run v1.1 config=go_game_reconstruction_1
+[2026-11-28T15:26:30Z] task 1/1 computing_math/go_game_reconstruction_1 executor=local
+[2026-11-28T15:26:30Z] workspace unpacked 4 entries
+[2026-11-28T15:26:30Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T15:31:30Z] run go_game_reconstruction_1-ac1af8b4 finished turns=6 score=0.0

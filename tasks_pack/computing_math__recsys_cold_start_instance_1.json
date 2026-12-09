@@ -1,0 +1,59 @@
+{
+  "id": "computing_math/recsys_cold_start_instance_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Evaluate the cold start recommender on the interactions in data/: report recall at ten for the three strategies and pick a winner. Save the evaluation script, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/recsys_cold_start_instance_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3c0326614dd3c8b7ac4a0b8ee8ada45b03c951a8fb1a71365b80b5c9668d9271"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/recsys_cold_start_instance_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Evaluate the cold start recommender on the interactions in data/: report recall at ten for the three strategies and pick a winner.",
+      "Save the evaluation script, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "computing_math/recsys_cold_start_instance_1",
+      "clauses": [
+        "Evaluate the cold start recommender on the interactions in data/: report recall at ten for the three strategies and pick a winner.",
+        "Save the evaluation script, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Evaluate the cold start recommender on the interactions in data/: report recall at ten for the three strategies and pick a winner. Save the evaluation script, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

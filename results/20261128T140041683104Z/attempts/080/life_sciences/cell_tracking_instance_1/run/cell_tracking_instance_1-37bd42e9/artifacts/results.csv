@@ -1,0 +1,4 @@
+metric,value
+cell_tracking_instance_1,7.7367
+cell_tracking_instance_1_reference,7.8812
+abs_error,0.1445

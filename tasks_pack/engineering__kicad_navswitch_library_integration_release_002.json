@@ -1,0 +1,59 @@
+{
+  "id": "engineering/kicad_navswitch_library_integration_release_002",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Integrate the navigation switch symbol and footprint into the KiCad library, fix the pin mapping and pass the ERC. Save the library files, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/kicad_navswitch_library_integration_release_002/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:54e15a920e20590d6762d82bd5f05bc29f2c408658c09d6a31106c6de784eabf"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/kicad_navswitch_library_integration_release_002/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Integrate the navigation switch symbol and footprint into the KiCad library, fix the pin mapping and pass the ERC.",
+      "Save the library files, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "engineering/kicad_navswitch_library_integration_release_002",
+      "clauses": [
+        "Integrate the navigation switch symbol and footprint into the KiCad library, fix the pin mapping and pass the ERC.",
+        "Save the library files, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Integrate the navigation switch symbol and footprint into the KiCad library, fix the pin mapping and pass the ERC. Save the library files, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

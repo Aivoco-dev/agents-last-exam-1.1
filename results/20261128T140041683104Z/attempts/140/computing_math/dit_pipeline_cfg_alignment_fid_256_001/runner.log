@@ -1,0 +1,5 @@
+[2026-11-28T22:24:41Z] ale_run v1.1 config=dit_pipeline_cfg_alignment_fid_256_001
+[2026-11-28T22:24:41Z] task 1/1 computing_math/dit_pipeline_cfg_alignment_fid_256_001 executor=local
+[2026-11-28T22:24:41Z] workspace unpacked 4 entries
+[2026-11-28T22:24:41Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T22:26:29Z] run dit_pipeline_cfg_alignment_fid_256_001-769b1a2e finished turns=11 score=1.0

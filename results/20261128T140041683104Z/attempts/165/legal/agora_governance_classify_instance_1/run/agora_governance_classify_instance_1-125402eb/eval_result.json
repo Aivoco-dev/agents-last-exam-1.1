@@ -1,0 +1,32 @@
+{
+  "task": "legal/agora_governance_classify_instance_1",
+  "eval_status": "success",
+  "score": 1.0,
+  "rubric": [
+    {
+      "criterion": "Every document in scope is reviewed",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "The extracted clauses or figures match the reference",
+      "weight": 0.3,
+      "earned": 0.3,
+      "passed": true
+    },
+    {
+      "criterion": "Each finding cites the source document",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    },
+    {
+      "criterion": "The deliverable follows the requested format",
+      "weight": 0.2,
+      "earned": 0.2,
+      "passed": true
+    }
+  ],
+  "notes": "All rubric criteria were met."
+}

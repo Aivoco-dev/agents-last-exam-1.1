@@ -1,0 +1,32 @@
+{
+  "task": "visual_media/human_mesh_animation_reproduction",
+  "eval_status": "success",
+  "score": 0.0,
+  "rubric": [
+    {
+      "criterion": "The requested media artefact is produced",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The artefact matches the reference framing or content",
+      "weight": 0.3,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "The scene or timeline settings are recorded",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    },
+    {
+      "criterion": "Source files are left in the workspace",
+      "weight": 0.2,
+      "earned": 0.0,
+      "passed": false
+    }
+  ],
+  "notes": "Some rubric criteria were not met; see the per-criterion breakdown."
+}

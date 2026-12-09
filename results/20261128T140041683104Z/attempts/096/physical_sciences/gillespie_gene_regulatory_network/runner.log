@@ -1,0 +1,5 @@
+[2026-11-28T19:46:00Z] ale_run v1.1 config=gillespie_gene_regulatory_network
+[2026-11-28T19:46:00Z] task 1/1 physical_sciences/gillespie_gene_regulatory_network executor=local
+[2026-11-28T19:46:00Z] workspace unpacked 4 entries
+[2026-11-28T19:46:00Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T19:49:38Z] run gillespie_gene_regulatory_network-bf72b4d8 finished turns=6 score=0.0

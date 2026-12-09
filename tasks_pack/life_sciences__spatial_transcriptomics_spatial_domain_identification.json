@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/spatial_transcriptomics_spatial_domain_identification",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Identify spatial domains in the Visium sample in data/ and report the domain count, their marker genes and the spatial coherence. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/spatial_transcriptomics_spatial_domain_identification/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3f721ab730a4fed26c8f54fb9004db8220ea86a5d42de93449d50ce7d30f8bbe"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/spatial_transcriptomics_spatial_domain_identification/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Identify spatial domains in the Visium sample in data/ and report the domain count, their marker genes and the spatial coherence.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/spatial_transcriptomics_spatial_domain_identification",
+      "clauses": [
+        "Identify spatial domains in the Visium sample in data/ and report the domain count, their marker genes and the spatial coherence.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Identify spatial domains in the Visium sample in data/ and report the domain count, their marker genes and the spatial coherence. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

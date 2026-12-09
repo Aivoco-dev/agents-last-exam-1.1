@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/sa_aki_phenotyping",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Phenotype sepsis associated acute kidney injury from the ICU tables in data/ and report incidence and stage distribution. Save the cohort, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/sa_aki_phenotyping/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:df3c895b5b531b476805909317f1f1cbd83c77eb8c9da03566dd996dca7404d0"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/sa_aki_phenotyping/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Phenotype sepsis associated acute kidney injury from the ICU tables in data/ and report incidence and stage distribution.",
+      "Save the cohort, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/sa_aki_phenotyping",
+      "clauses": [
+        "Phenotype sepsis associated acute kidney injury from the ICU tables in data/ and report incidence and stage distribution.",
+        "Save the cohort, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Phenotype sepsis associated acute kidney injury from the ICU tables in data/ and report incidence and stage distribution. Save the cohort, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,5 @@
+[2026-11-28T18:57:14Z] ale_run v1.1 config=idp_ensemble_scoring
+[2026-11-28T18:57:14Z] task 1/1 life_sciences/idp_ensemble_scoring executor=local
+[2026-11-28T18:57:14Z] workspace unpacked 4 entries
+[2026-11-28T18:57:14Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T18:59:57Z] run idp_ensemble_scoring-5c27d00a finished turns=9 score=1.0

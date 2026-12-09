@@ -1,0 +1,5 @@
+[2026-11-28T20:31:54Z] ale_run v1.1 config=atwood_2022_measles_vaccine_reproduction
+[2026-11-28T20:31:54Z] task 1/1 social_sciences/atwood_2022_measles_vaccine_reproduction executor=local
+[2026-11-28T20:31:54Z] workspace unpacked 4 entries
+[2026-11-28T20:31:54Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T20:35:18Z] run atwood_2022_measles_vaccine_reproduction-65bbc044 finished turns=7 score=0.0

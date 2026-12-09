@@ -1,0 +1,5 @@
+[2026-11-29T00:06:20Z] ale_run v1.1 config=agora_governance_classify_instance_1
+[2026-11-29T00:06:20Z] task 1/1 legal/agora_governance_classify_instance_1 executor=local
+[2026-11-29T00:06:20Z] workspace unpacked 4 entries
+[2026-11-29T00:06:20Z] normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+[2026-11-29T00:11:05Z] run agora_governance_classify_instance_1-125402eb finished turns=9 score=1.0

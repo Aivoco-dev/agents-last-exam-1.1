@@ -1,0 +1,5 @@
+[2026-11-28T15:36:32Z] ale_run v1.1 config=mp_checkpoint_consolidation_v2
+[2026-11-28T15:36:32Z] task 1/1 computing_math/mp_checkpoint_consolidation_v2 executor=local
+[2026-11-28T15:36:32Z] workspace unpacked 4 entries
+[2026-11-28T15:36:32Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T15:41:41Z] run mp_checkpoint_consolidation_v2-c0a94f06 finished turns=10 score=1.0

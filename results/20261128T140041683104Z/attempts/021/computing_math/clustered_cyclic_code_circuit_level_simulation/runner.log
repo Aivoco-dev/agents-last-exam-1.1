@@ -1,0 +1,5 @@
+[2026-11-28T15:04:41Z] ale_run v1.1 config=clustered_cyclic_code_circuit_level_simulation
+[2026-11-28T15:04:41Z] task 1/1 computing_math/clustered_cyclic_code_circuit_level_simulation executor=local
+[2026-11-28T15:04:41Z] workspace unpacked 4 entries
+[2026-11-28T15:04:41Z] normalise clauses 2 artifacts 4 dropped 0 fidelity 1.0
+[2026-11-28T15:06:21Z] run clustered_cyclic_code_circuit_level_simulation-1e2db65e finished turns=6 score=0.0

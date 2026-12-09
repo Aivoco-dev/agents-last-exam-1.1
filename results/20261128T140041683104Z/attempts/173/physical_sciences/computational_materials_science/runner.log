@@ -1,0 +1,5 @@
+[2026-11-29T00:36:54Z] ale_run v1.1 config=computational_materials_science
+[2026-11-29T00:36:54Z] task 1/1 physical_sciences/computational_materials_science executor=local
+[2026-11-29T00:36:54Z] workspace unpacked 4 entries
+[2026-11-29T00:36:54Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-29T00:41:53Z] run computational_materials_science-68c6ca47 finished turns=10 score=0.5

@@ -1,0 +1,5 @@
+[2026-11-28T14:14:18Z] ale_run v1.1 config=bpmn_category_governance_restructuring_l3
+[2026-11-28T14:14:18Z] task 1/1 business_finance/bpmn_category_governance_restructuring_l3 executor=local
+[2026-11-28T14:14:18Z] workspace unpacked 4 entries
+[2026-11-28T14:14:18Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T14:17:21Z] run bpmn_category_governance_restructuring_l3-d0e58e97 finished turns=8 score=1.0

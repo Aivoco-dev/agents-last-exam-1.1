@@ -1,0 +1,5 @@
+[2026-11-28T14:08:20Z] ale_run v1.1 config=ar_full_300
+[2026-11-28T14:08:20Z] task 1/1 business_finance/ar_full_300 executor=local
+[2026-11-28T14:08:20Z] workspace unpacked 4 entries
+[2026-11-28T14:08:20Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T14:10:35Z] run ar_full_300-9b5933ea finished turns=6 score=0.5

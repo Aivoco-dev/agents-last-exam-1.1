@@ -1,0 +1,4 @@
+metric,value
+nhanes_confounder_sensitivit,5.1230
+nhanes_confounder_sensitivit_reference,5.0886
+abs_error,0.0344

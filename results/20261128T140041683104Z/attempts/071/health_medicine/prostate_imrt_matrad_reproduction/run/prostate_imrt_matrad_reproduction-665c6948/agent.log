@@ -1,0 +1,15 @@
+18:11:25 agent start task=health_medicine/prostate_imrt_matrad_reproduction
+18:11:25 normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+18:11:44 turn 1 write_file (624 bytes)
+18:12:08 turn 2 run_command (28 bytes)
+18:12:29 turn 3 run_command (35 bytes)
+18:12:51 turn 4 run_command (111 bytes)
+18:13:09 turn 5 write_file (241 bytes)
+18:13:23 turn 6 run_command (34 bytes)
+18:13:41 turn 7 run_command (97 bytes)
+18:14:02 turn 8 write_file (191 bytes)
+18:14:19 turn 9 run_command (34 bytes)
+18:14:41 turn 10 run_command (233 bytes)
+18:15:00 turn 11 write_file (450 bytes)
+18:15:25 turn 12 run_command (99 bytes)
+18:15:28 agent stop turns=12

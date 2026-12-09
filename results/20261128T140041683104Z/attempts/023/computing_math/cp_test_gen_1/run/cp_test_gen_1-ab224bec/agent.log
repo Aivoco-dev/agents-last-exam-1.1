@@ -1,0 +1,9 @@
+15:08:59 agent start task=computing_math/cp_test_gen_1
+15:08:59 normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+15:09:37 turn 1 write_file (690 bytes)
+15:10:03 turn 2 run_command (28 bytes)
+15:10:49 turn 3 run_command (32 bytes)
+15:11:34 turn 4 run_command (57 bytes)
+15:12:20 turn 5 read_file (23 bytes)
+15:12:54 turn 6 run_command (31 bytes)
+15:12:58 agent stop turns=6

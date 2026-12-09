@@ -1,0 +1,5 @@
+[2026-11-28T18:49:56Z] ale_run v1.1 config=cell_tracking_instance_1
+[2026-11-28T18:49:56Z] task 1/1 life_sciences/cell_tracking_instance_1 executor=local
+[2026-11-28T18:49:56Z] workspace unpacked 4 entries
+[2026-11-28T18:49:56Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T18:52:05Z] run cell_tracking_instance_1-37bd42e9 finished turns=9 score=1.0

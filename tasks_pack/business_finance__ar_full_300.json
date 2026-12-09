@@ -1,0 +1,60 @@
+{
+  "id": "business_finance/ar_full_300",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "For the 300-invoice extract in ar_300.csv compute the ageing profile, the DSO on a 365 day basis and the expected loss at the stated recovery rates. Save the numbers to results.csv and the commentary to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/ar_full_300/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:fbc65a523c033c3ab371536d2d8e95efb9d4942922dee4f776caa536df8de370"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/ar_full_300/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "For the 300-invoice extract in ar_300.csv compute the ageing profile, the DSO on a 365 day basis and the expected loss at the stated recovery rates.",
+      "Save the numbers to results.csv and the commentary to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/ar_full_300",
+      "clauses": [
+        "For the 300-invoice extract in ar_300.csv compute the ageing profile, the DSO on a 365 day basis and the expected loss at the stated recovery rates.",
+        "Save the numbers to results.csv and the commentary to report.md."
+      ],
+      "artifacts": [
+        "ar_300.csv",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "For the 300-invoice extract in ar_300.csv compute the ageing profile, the DSO on a 365 day basis and the expected loss at the stated recovery rates. Save the numbers to results.csv and the commentary to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

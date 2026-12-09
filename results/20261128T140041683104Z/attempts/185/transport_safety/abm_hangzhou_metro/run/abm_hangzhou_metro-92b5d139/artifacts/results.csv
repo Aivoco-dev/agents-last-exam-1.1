@@ -1,0 +1,4 @@
+metric,value
+abm_hangzhou_metro,3.1322
+abm_hangzhou_metro_reference,3.2720
+abs_error,0.1398

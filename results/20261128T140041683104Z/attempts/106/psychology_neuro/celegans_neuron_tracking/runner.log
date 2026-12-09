@@ -1,0 +1,5 @@
+[2026-11-28T20:18:26Z] ale_run v1.1 config=celegans_neuron_tracking
+[2026-11-28T20:18:26Z] task 1/1 psychology_neuro/celegans_neuron_tracking executor=local
+[2026-11-28T20:18:26Z] workspace unpacked 4 entries
+[2026-11-28T20:18:26Z] normalise clauses 3 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T20:22:28Z] run celegans_neuron_tracking-d6b56b63 finished turns=7 score=0.0

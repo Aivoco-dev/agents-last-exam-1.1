@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/tcga_brca_deg_analysis",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Run the differential expression analysis for the TCGA-BRCA tumour and normal samples and report the top twenty genes with log fold change and adjusted p value. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/tcga_brca_deg_analysis/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b66b9b1e42aec0e23f3ac49482b383d2103c053cf601dbd7f375059d9f28d2ed"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/tcga_brca_deg_analysis/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run the differential expression analysis for the TCGA-BRCA tumour and normal samples and report the top twenty genes with log fold change and adjusted p value.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/tcga_brca_deg_analysis",
+      "clauses": [
+        "Run the differential expression analysis for the TCGA-BRCA tumour and normal samples and report the top twenty genes with log fold change and adjusted p value.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Run the differential expression analysis for the TCGA-BRCA tumour and normal samples and report the top twenty genes with log fold change and adjusted p value. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,5 @@
+[2026-11-28T22:59:39Z] ale_run v1.1 config=Analog_Active
+[2026-11-28T22:59:39Z] task 1/1 engineering/Analog_Active executor=local
+[2026-11-28T22:59:39Z] workspace unpacked 4 entries
+[2026-11-28T22:59:39Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T23:04:21Z] run Analog_Active-d207ca9c finished turns=9 score=0.0

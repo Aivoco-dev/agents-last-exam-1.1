@@ -1,0 +1,5 @@
+[2026-11-28T16:03:45Z] ale_run v1.1 config=synthetic_causal_structure_inference
+[2026-11-28T16:03:45Z] task 1/1 computing_math/synthetic_causal_structure_inference executor=local
+[2026-11-28T16:03:45Z] workspace unpacked 4 entries
+[2026-11-28T16:03:45Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T16:05:43Z] run synthetic_causal_structure_inference-7399bc16 finished turns=12 score=1.0

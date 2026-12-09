@@ -1,0 +1,5 @@
+[2026-11-28T18:47:51Z] ale_run v1.1 config=amber_three_stage_mmgbsa_workflow_instance_1
+[2026-11-28T18:47:51Z] task 1/1 life_sciences/amber_three_stage_mmgbsa_workflow_instance_1 executor=local
+[2026-11-28T18:47:51Z] workspace unpacked 4 entries
+[2026-11-28T18:47:51Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T18:49:40Z] run amber_three_stage_mmgbsa_workflow_instance_1-cb46f5e9 finished turns=9 score=1.0

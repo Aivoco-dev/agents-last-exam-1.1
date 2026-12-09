@@ -1,0 +1,5 @@
+[2026-11-28T19:05:06Z] ale_run v1.1 config=tcga_brca_deg_analysis
+[2026-11-28T19:05:06Z] task 1/1 life_sciences/tcga_brca_deg_analysis executor=local
+[2026-11-28T19:05:06Z] workspace unpacked 4 entries
+[2026-11-28T19:05:06Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T19:08:47Z] run tcga_brca_deg_analysis-6e141e5a finished turns=7 score=0.0

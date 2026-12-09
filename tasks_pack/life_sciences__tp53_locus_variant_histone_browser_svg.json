@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/tp53_locus_variant_histone_browser_svg",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Render the TP53 locus variant diagram as an SVG in the style of the histone track example, with the track labels and the variant positions marked. Save the SVG, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/tp53_locus_variant_histone_browser_svg/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6709578c098a7a67140c613d0cda00602280e0fdeab29c6efd0f9c11e847b541"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/tp53_locus_variant_histone_browser_svg/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Render the TP53 locus variant diagram as an SVG in the style of the histone track example, with the track labels and the variant positions marked.",
+      "Save the SVG, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/tp53_locus_variant_histone_browser_svg",
+      "clauses": [
+        "Render the TP53 locus variant diagram as an SVG in the style of the histone track example, with the track labels and the variant positions marked.",
+        "Save the SVG, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Render the TP53 locus variant diagram as an SVG in the style of the histone track example, with the track labels and the variant positions marked. Save the SVG, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

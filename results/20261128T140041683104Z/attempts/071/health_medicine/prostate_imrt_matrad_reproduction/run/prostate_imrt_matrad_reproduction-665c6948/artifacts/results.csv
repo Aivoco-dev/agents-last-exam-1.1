@@ -1,0 +1,4 @@
+metric,value
+prostate_imrt_matrad_reprodu,6.2915
+prostate_imrt_matrad_reprodu_reference,6.4225
+abs_error,0.1310

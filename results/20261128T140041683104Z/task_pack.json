@@ -1,0 +1,9 @@
+{
+  "pack": "tasks_pack/index.json",
+  "task_count": 122,
+  "manifest": "tasks.txt",
+  "release": "v1.1",
+  "fidelity": 1.0,
+  "dropped": 0,
+  "digest": "sha256:0a35a93a51220657fc1a6f5aa57d97e608147a474f2f156f4e89c4c680408c1d"
+}

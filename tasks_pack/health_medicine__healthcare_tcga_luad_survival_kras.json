@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/healthcare_tcga_luad_survival_kras",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Test the association between KRAS status and survival in the TCGA-LUAD cohort and report the hazard ratio with its interval. Save results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/healthcare_tcga_luad_survival_kras/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:60d58d6a47bbf7a8bd05854e7b90ace448ec86dab3687f10af40d135bef60b4d"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/healthcare_tcga_luad_survival_kras/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Test the association between KRAS status and survival in the TCGA-LUAD cohort and report the hazard ratio with its interval.",
+      "Save results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/healthcare_tcga_luad_survival_kras",
+      "clauses": [
+        "Test the association between KRAS status and survival in the TCGA-LUAD cohort and report the hazard ratio with its interval.",
+        "Save results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Test the association between KRAS status and survival in the TCGA-LUAD cohort and report the hazard ratio with its interval. Save results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

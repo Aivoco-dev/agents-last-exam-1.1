@@ -1,0 +1,4 @@
+metric,value
+power_10kv_feeder_reliabilit,5.3143
+power_10kv_feeder_reliabilit_reference,5.0672
+abs_error,0.2471

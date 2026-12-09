@@ -1,0 +1,5 @@
+[2026-11-28T20:09:27Z] ale_run v1.1 config=phonon_dispersion_thermodynamics
+[2026-11-28T20:09:27Z] task 1/1 physical_sciences/phonon_dispersion_thermodynamics executor=local
+[2026-11-28T20:09:27Z] workspace unpacked 4 entries
+[2026-11-28T20:09:27Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T20:11:18Z] run phonon_dispersion_thermodynamics-a0685cb9 finished turns=7 score=0.0

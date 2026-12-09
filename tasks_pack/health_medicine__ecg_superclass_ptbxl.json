@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/ecg_superclass_ptbxl",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Classify the PTB-XL superclasses with the provided splits and report macro AUROC and the confusion matrix. Save the pipeline, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/ecg_superclass_ptbxl/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:057e65627a0e09fa5713b450f71a36523bfd87d996afe20e3a062c9cffed365e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/ecg_superclass_ptbxl/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Classify the PTB-XL superclasses with the provided splits and report macro AUROC and the confusion matrix.",
+      "Save the pipeline, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/ecg_superclass_ptbxl",
+      "clauses": [
+        "Classify the PTB-XL superclasses with the provided splits and report macro AUROC and the confusion matrix.",
+        "Save the pipeline, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Classify the PTB-XL superclasses with the provided splits and report macro AUROC and the confusion matrix. Save the pipeline, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

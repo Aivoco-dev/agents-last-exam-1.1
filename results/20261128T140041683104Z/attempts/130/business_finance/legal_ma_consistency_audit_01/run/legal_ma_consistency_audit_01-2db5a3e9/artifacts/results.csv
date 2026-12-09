@@ -1,0 +1,4 @@
+metric,value
+legal_ma_consistency_audit_0,5.3310
+legal_ma_consistency_audit_0_reference,5.4766
+abs_error,0.1456

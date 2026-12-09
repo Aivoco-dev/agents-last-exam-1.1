@@ -1,0 +1,5 @@
+[2026-11-28T20:40:29Z] ale_run v1.1 config=fds_single_compartment_detector_reconstruction
+[2026-11-28T20:40:29Z] task 1/1 transport_safety/fds_single_compartment_detector_reconstruction executor=local
+[2026-11-28T20:40:29Z] workspace unpacked 4 entries
+[2026-11-28T20:40:29Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T20:43:59Z] run fds_single_compartment_detector_reconstruction-7c1a0d85 finished turns=6 score=0.0

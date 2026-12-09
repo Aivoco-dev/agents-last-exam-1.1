@@ -1,0 +1,59 @@
+{
+  "id": "health_medicine/prostate_imrt_matrad_reproduction",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Reproduce the prostate IMRT plan from the MATRAD example and report the target D95 and rectum V70. Save the dose statistics, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/prostate_imrt_matrad_reproduction/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a40d3942c893a489db8d1069f1379960adb9340d7e0310cad74e23d3855a624b"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/prostate_imrt_matrad_reproduction/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Reproduce the prostate IMRT plan from the MATRAD example and report the target D95 and rectum V70.",
+      "Save the dose statistics, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "health_medicine/prostate_imrt_matrad_reproduction",
+      "clauses": [
+        "Reproduce the prostate IMRT plan from the MATRAD example and report the target D95 and rectum V70.",
+        "Save the dose statistics, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Reproduce the prostate IMRT plan from the MATRAD example and report the target D95 and rectum V70. Save the dose statistics, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

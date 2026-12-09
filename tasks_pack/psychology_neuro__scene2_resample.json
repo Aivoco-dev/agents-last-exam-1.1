@@ -1,0 +1,59 @@
+{
+  "id": "psychology_neuro/scene2_resample",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Resample the scene two recordings to the target sampling rate and report the resulting duration and the event timings. Save the resampled files, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/scene2_resample/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:5ac0cdfc0058941317129b7ad6306928aa4612b1c758a6709e1c21819ce5c594"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/scene2_resample/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Resample the scene two recordings to the target sampling rate and report the resulting duration and the event timings.",
+      "Save the resampled files, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "psychology_neuro/scene2_resample",
+      "clauses": [
+        "Resample the scene two recordings to the target sampling rate and report the resulting duration and the event timings.",
+        "Save the resampled files, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Resample the scene two recordings to the target sampling rate and report the resulting duration and the event timings. Save the resampled files, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

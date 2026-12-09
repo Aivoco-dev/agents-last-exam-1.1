@@ -1,0 +1,60 @@
+{
+  "id": "visual_media/atlas_outpost_graybox_navigation",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Block out the Atlas outpost graybox scene in Blender from the plan in plan.png, keeping the navigation clearances in spec.md. Save the blend file, a preview render and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/atlas_outpost_graybox_navigation/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:152d5b7b21ecdc9a65a340ed0e553e95b8dc5f1a714ce9cb18dbdd80cefb1c1e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/atlas_outpost_graybox_navigation/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Block out the Atlas outpost graybox scene in Blender from the plan in plan.png, keeping the navigation clearances in spec.md.",
+      "Save the blend file, a preview render and report.md."
+    ],
+    "spec": {
+      "task": "visual_media/atlas_outpost_graybox_navigation",
+      "clauses": [
+        "Block out the Atlas outpost graybox scene in Blender from the plan in plan.png, keeping the navigation clearances in spec.md.",
+        "Save the blend file, a preview render and report.md."
+      ],
+      "artifacts": [
+        "plan.png",
+        "spec.md",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Block out the Atlas outpost graybox scene in Blender from the plan in plan.png, keeping the navigation clearances in spec.md. Save the blend file, a preview render and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

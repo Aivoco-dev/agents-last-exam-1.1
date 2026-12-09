@@ -1,0 +1,60 @@
+{
+  "id": "business_finance/internal_employee_agent_instance_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Answer the five internal HR questions in questions.json using only the policy documents in policies/, citing the section for each answer. Save the answers to results.csv and the notes to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/internal_employee_agent_instance_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0fbb90949d7db693c40abca398fba1f84e936828e178bd4ac1b472202b9863bf"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/internal_employee_agent_instance_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Answer the five internal HR questions in questions.json using only the policy documents in policies/, citing the section for each answer.",
+      "Save the answers to results.csv and the notes to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/internal_employee_agent_instance_1",
+      "clauses": [
+        "Answer the five internal HR questions in questions.json using only the policy documents in policies/, citing the section for each answer.",
+        "Save the answers to results.csv and the notes to report.md."
+      ],
+      "artifacts": [
+        "questions.json",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Answer the five internal HR questions in questions.json using only the policy documents in policies/, citing the section for each answer. Save the answers to results.csv and the notes to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

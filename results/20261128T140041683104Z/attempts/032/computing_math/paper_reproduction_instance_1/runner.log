@@ -1,0 +1,5 @@
+[2026-11-28T15:44:30Z] ale_run v1.1 config=paper_reproduction_instance_1
+[2026-11-28T15:44:30Z] task 1/1 computing_math/paper_reproduction_instance_1 executor=local
+[2026-11-28T15:44:30Z] workspace unpacked 4 entries
+[2026-11-28T15:44:30Z] normalise clauses 2 artifacts 3 dropped 0 fidelity 1.0
+[2026-11-28T15:47:49Z] run paper_reproduction_instance_1-70bfcc36 finished turns=7 score=0.0

@@ -1,0 +1,60 @@
+{
+  "id": "business_finance/digital_marketing_ab_test_analysis_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Analyse the A/B test in ab_test.csv: conversion rate per arm, absolute and relative lift, a two proportion z test and the 95% interval, then decide whether to ship. Save the statistics to results.csv and the decision to report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/digital_marketing_ab_test_analysis_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6146660190c6ff8e4490a68b9001e9259b86d49d581a7bda8ba0cbb80ec1ba23"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/digital_marketing_ab_test_analysis_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Analyse the A/B test in ab_test.csv: conversion rate per arm, absolute and relative lift, a two proportion z test and the 95% interval, then decide whether to ship.",
+      "Save the statistics to results.csv and the decision to report.md."
+    ],
+    "spec": {
+      "task": "business_finance/digital_marketing_ab_test_analysis_1",
+      "clauses": [
+        "Analyse the A/B test in ab_test.csv: conversion rate per arm, absolute and relative lift, a two proportion z test and the 95% interval, then decide whether to ship.",
+        "Save the statistics to results.csv and the decision to report.md."
+      ],
+      "artifacts": [
+        "ab_test.csv",
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Analyse the A/B test in ab_test.csv: conversion rate per arm, absolute and relative lift, a two proportion z test and the 95% interval, then decide whether to ship. Save the statistics to results.csv and the decision to report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

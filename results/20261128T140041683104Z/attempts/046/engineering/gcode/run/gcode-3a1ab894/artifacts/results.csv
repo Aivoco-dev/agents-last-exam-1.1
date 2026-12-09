@@ -1,0 +1,4 @@
+metric,value
+gcode,9.7356
+gcode_reference,10.1108
+abs_error,0.3752

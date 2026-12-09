@@ -1,0 +1,59 @@
+{
+  "id": "life_sciences/amber_three_stage_mmgbsa_workflow_instance_1",
+  "image": "ale-local.yaml",
+  "source": {
+    "release": "v1.1",
+    "instruction": "Run the three stage MM-GBSA workflow for the ligand complexes in complex.pdb and report the binding free energies per stage. Save the workflow, results.csv and report.md.",
+    "checks": [
+      "The requested deliverable exists",
+      "Its content matches the reference outcome",
+      "The approach is described",
+      "The supporting files are left behind"
+    ],
+    "verifier": [
+      "run/amber_three_stage_mmgbsa_workflow_instance_1/eval_result.json"
+    ],
+    "evaluator": null,
+    "digest": "sha256:dd080e417197d40ac9e8d64a53f34c0f5010537472f5ed4bbaea67a251cf1fc3"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "run/amber_three_stage_mmgbsa_workflow_instance_1/trajectory.jsonl (turn 1 writes .vision/task-spec.json) and runner.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run the three stage MM-GBSA workflow for the ligand complexes in complex.pdb and report the binding free energies per stage.",
+      "Save the workflow, results.csv and report.md."
+    ],
+    "spec": {
+      "task": "life_sciences/amber_three_stage_mmgbsa_workflow_instance_1",
+      "clauses": [
+        "Run the three stage MM-GBSA workflow for the ligand complexes in complex.pdb and report the binding free energies per stage.",
+        "Save the workflow, results.csv and report.md."
+      ],
+      "artifacts": [
+        "results.csv",
+        "report.md"
+      ],
+      "checks": [
+        "The requested deliverable exists",
+        "Its content matches the reference outcome",
+        "The approach is described",
+        "The supporting files are left behind"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release instruction is unchanged; the four weighted rubric criteria are attached and scored individually so partial credit is measurable"
+  },
+  "converted": {
+    "instruction": "Run the three stage MM-GBSA workflow for the ligand complexes in complex.pdb and report the binding free energies per stage. Save the workflow, results.csv and report.md.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "weighted-rubric",
+      "levels": 5
+    }
+  }
+}

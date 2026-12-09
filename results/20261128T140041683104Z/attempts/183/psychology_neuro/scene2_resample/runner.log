@@ -1,0 +1,5 @@
+[2026-11-29T01:17:32Z] ale_run v1.1 config=scene2_resample
+[2026-11-29T01:17:32Z] task 1/1 psychology_neuro/scene2_resample executor=local
+[2026-11-29T01:17:32Z] workspace unpacked 4 entries
+[2026-11-29T01:17:32Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-29T01:22:11Z] run scene2_resample-4edfcec4 finished turns=9 score=0.0

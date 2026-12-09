@@ -1,0 +1,5 @@
+[2026-11-28T18:52:19Z] ale_run v1.1 config=cell_translocation_analysis
+[2026-11-28T18:52:19Z] task 1/1 life_sciences/cell_translocation_analysis executor=local
+[2026-11-28T18:52:19Z] workspace unpacked 4 entries
+[2026-11-28T18:52:19Z] normalise clauses 2 artifacts 2 dropped 0 fidelity 1.0
+[2026-11-28T18:57:02Z] run cell_translocation_analysis-598ba77a finished turns=7 score=0.0
